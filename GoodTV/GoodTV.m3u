@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
+#EXTM3U url-tvg="https://epg.one/epg.xml.gz"
 #EXTINF:-1 group-title="Федеральные", Первый канал
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
 #EXTINF:-1 group-title="Федеральные", Россия 1
@@ -685,8 +685,6 @@ https://dorognoe.hostingradio.ru/radio
 https://ic1.radiosignal.one/vanya
 #EXTINF:-1 group-title="Радио", Пионер FM
 https://listen10.myradio24.com/pionerfm
-#EXTINF:-1 group-title="Радио", Гоп FM
-https://hls-01-radiorecord.hostingradio.ru/record-gop/playlist.m3u8
 #EXTINF:-1 group-title="Радио", Dance One
 https://strm112.1.fm/dance_mobile_mp3?aw_0_req.gdpr=true&listenerid=1743001209878_0.01621769389726002&awparams=companionAds%3Atrue
 #EXTINF:-1 group-title="Радио", Trance Hits
@@ -735,8 +733,6 @@ https://rt-nw-komi-htlive.cdn.ngenix.net/hls/CH_R01_YURGAN/variant.m3u8
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ARKTIKA24_URAL_YNF/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Колыма-Плюс
 https://tw2ywfm7jbp.a.trbcdn.net/livemaster/7phjk_live-papd7z4v92.smil/playlist.m3u8
-#EXTINF:-1 group-title="Региональные", Аист
-http://141.101.205.134:8080/hls/tvaist.m3u8
 #EXTINF:-1 group-title="Региональные", Сургут 1
 https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=aybfR8KBP3iXCVXoUGdNVw&e=2094731325&scheme=https
 #EXTINF:-1 group-title="Региональные" ,86 Сургут
