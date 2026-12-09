@@ -105,7 +105,7 @@ if __name__ == "__main__":
         generate_markdown(
             title="📡 Список телеканалов и радиостанций GoodTV",
             description="Полный актуальный список каналов основного плейлиста, разбитый по тематическим категориям.",
-            raw_url="https://githubusercontent.com",
+            raw_url="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/GoodTV/GoodTV.m3u",
             categories=tv_cats,
             total_count=tv_total,
             output_path=tv_md,
@@ -118,7 +118,7 @@ if __name__ == "__main__":
         generate_markdown(
             title="🎬 Каталог медиатеки GoodTV",
             description="Полный список фильмов, мультфильмов, сериалов и документальных циклов в медиатеке.",
-            raw_url="https://githubusercontent.com",
+            raw_url="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/GoodTV/GoodTV_Mediateka.m3u",
             categories=med_cats,
             total_count=med_total,
             output_path=med_md,

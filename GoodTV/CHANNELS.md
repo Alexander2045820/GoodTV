@@ -4,7 +4,7 @@
 
 **Всего позиций:** `568` | **Категорий:** `23`
 
-🔗 **Прямая ссылка на плейлист:** `https://githubusercontent.com`
+🔗 **Прямая ссылка на плейлист:** `https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/GoodTV/GoodTV.m3u`
 
 ⬅️ [Вернуться на главную страницу](../README.md)
 
