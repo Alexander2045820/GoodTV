@@ -18,11 +18,128 @@
     "last_checked": "2026-12-10"
   },
   {
+    "name": "Stable IPTV",
+    "url": "https://dl.dropbox.com/s/7gx1g5nvu4as44t/AA.m3u",
+    "active": true,
+    "priority": 2,
+    "channels_count": 1654,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "NaggTV",
+    "url": "https://ngrch.github.io/iptv/ru.m3u",
+    "active": true,
+    "priority": 2,
+    "channels_count": 642,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
     "name": "Dimonovich TV",
     "url": "https://raw.githubusercontent.com/Dimonovich/TV/refs/heads/Dimonovich/FREE/TV",
     "active": true,
     "priority": 3,
     "channels_count": 2501,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "ShamsTV",
+    "url": "https://tinyurl.com/shamsiptv",
+    "active": true,
+    "priority": 3,
+    "channels_count": 9835,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "SpirtTV",
+    "url": "https://spirt007.github.io/Tvru/Rus.m3u",
+    "active": true,
+    "priority": 3,
+    "channels_count": 539,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "CheburTV",
+    "url": "https://tinyurl.com/cheburashatv",
+    "active": true,
+    "priority": 3,
+    "channels_count": 5169,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "Suzus Mediateka",
+    "url": "https://tinyurl.com/suzusmediateka",
+    "active": true,
+    "priority": 3,
+    "channels_count": 28346,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "Dimonovich Mediateka",
+    "url": "https://raw.githubusercontent.com/Dimonovich/TV/refs/heads/Dimonovich/FREE/FILMS.m3u",
+    "active": true,
+    "priority": 3,
+    "channels_count": 6829,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "Sexture18+",
+    "url": "https://tinyurl.com/sexture18",
+    "active": true,
+    "priority": 3,
+    "channels_count": 513,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "IPTVorg",
+    "url": "https://iptv-org.github.io/iptv/index.m3u",
+    "active": true,
+    "priority": 3,
+    "channels_count": 11465,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "Russian TV",
+    "url": "https://pastebin.com/raw/d3mDM8Tv",
+    "active": true,
+    "priority": 3,
+    "channels_count": 187,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "Radio",
+    "url": "https://smart-iptv.ru/radio.m3u",
+    "active": true,
+    "priority": 3,
+    "channels_count": 624,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "Xteen18+",
+    "url": "https://tinyurl.com/xteen18",
+    "active": true,
+    "priority": 3,
+    "channels_count": 320,
+    "notes": "",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "Dimonovich Radio",
+    "url": "https://raw.githubusercontent.com/Dimonovich/TV/refs/heads/Dimonovich/FREE/RADIO.m3u",
+    "active": true,
+    "priority": 3,
+    "channels_count": 4543,
     "notes": "",
     "last_checked": "2026-12-10"
   }
