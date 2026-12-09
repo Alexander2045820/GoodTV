@@ -1,0 +1,20 @@
+[
+  {
+    "name": "IPTV-org Russia",
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/ru.m3u",
+    "active": true,
+    "priority": 1,
+    "channels_count": 0,
+    "notes": "Крупный международный агрегатор российских каналов",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "name": "Free-TV Russia",
+    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_russia.m3u8",
+    "active": true,
+    "priority": 2,
+    "channels_count": 0,
+    "notes": "Стабильные открытые потоки без гео-блокировок",
+    "last_checked": "2026-12-10"
+  }
+]
