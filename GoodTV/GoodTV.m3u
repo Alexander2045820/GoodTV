@@ -1047,6 +1047,8 @@ https://edge50.dc.beltelecom.by/ctv/ctv.stream/chunklist_b5160000_sleng.m3u8
 https://ngtrk.dc.beltelecom.by/vtv/_definst_/vitebsk.stream/playlist.m3u8
 #EXTINF:-1 group-title="Беларусь",Интекс Барановичи
 http://86.57.177.44:8110/intex
+#EXTINF:-1 group-title="Грузия", 1TV
+https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
 #EXTINF:-1 group-title="Казахстан", МТРК
 https://tvcdn01.oktv.kz/tv/mtrk/index.m3u8
 #EXTINF:-1 group-title="Казахстан", КТК
@@ -1059,10 +1061,24 @@ https://serv25.vintera.tv/novoetv/nov_tv/playlist.m3u8
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Кыргызстан", ОшТВ
 http://212.42.117.34:8080/hls/OshTV.m3u8
+#EXTINF:-1 group-title="Кыргызстан", Любимый 
+https://kgtv.online/live/lyubimyy/playlist.m3u8
+#EXTINF:-1 group-title="Кыргызстан", УТРК Баластан
+https://kgtv.online/live/utrk/chunklist_w1037221610.m3u8
+#EXTINF:-1 group-title="Кыргызстан", УТРК Маданият
+https://kgtv.online/live/madaniyat/chunklist_w631758037.m3u8
+#EXTINF:-1 group-title="Кыргызстан", УТРК Музыка 
+https://kgtv.online/live/muzyka/chunklist_w952237967.m3u8
 #EXTINF:-1 group-title="Узбекистан", ITV Cinema
 https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8
 #EXTINF:-1 group-title="Узбекистан", ITV Music
 https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8
+#EXTINF:-1 group-title="Узбекистан", SevimliTV
+https://stream8.cinerama.uz/1017/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Узбекистан", Toshkent
+https://stream8.cinerama.uz/1003/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Узбекистан", Zo'r TV
+https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Украина", Закон ТВ
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 group-title="Взрослые 18+",Русская ночь

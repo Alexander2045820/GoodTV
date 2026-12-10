@@ -1,9 +1,0 @@
-#EXTM3U url-tvg="https://epg.one/epg2.xml.gz"
-#EXTINF:-1 group-title="Saima telecom (vpn)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783089596/itu0anr8pvqkzxcv6xgi.png", Любимый [KG]
-https://kgtv.online/live/lyubimyy/playlist.m3u8
-#EXTINF:-1 group-title="Saima telecom (vpn)", УТРК Баластан [KG]
-https://kgtv.online/live/utrk/chunklist_w1037221610.m3u8
-#EXTINF:-1 group-title="Saima telecom (vpn)", УТРК Маданият [KG]
-https://kgtv.online/live/madaniyat/chunklist_w631758037.m3u8
-#EXTINF:-1 group-title="Saima telecom (vpn)", УТРК Музыка [KG]
-https://kgtv.online/live/muzyka/chunklist_w952237967.m3u8
