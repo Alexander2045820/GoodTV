@@ -12,7 +12,7 @@
     "name": "Free-TV Russia",
     "url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_russia.m3u8",
     "active": true,
-    "priority": 2,
+    "priority": 1,
     "channels_count": 59,
     "notes": "Стабильные открытые потоки без гео-блокировок",
     "last_checked": "2026-12-10"
@@ -39,7 +39,7 @@
     "name": "Dimonovich TV",
     "url": "https://raw.githubusercontent.com/Dimonovich/TV/refs/heads/Dimonovich/FREE/TV",
     "active": true,
-    "priority": 3,
+    "priority": 1,
     "channels_count": 2501,
     "notes": "",
     "last_checked": "2026-12-10"
@@ -48,7 +48,7 @@
     "name": "ShamsTV",
     "url": "https://tinyurl.com/shamsiptv",
     "active": true,
-    "priority": 3,
+    "priority": 1,
     "channels_count": 9835,
     "notes": "",
     "last_checked": "2026-12-10"
@@ -111,7 +111,7 @@
     "name": "Russian TV",
     "url": "https://pastebin.com/raw/d3mDM8Tv",
     "active": true,
-    "priority": 3,
+    "priority": 2,
     "channels_count": 187,
     "notes": "",
     "last_checked": "2026-12-10"
@@ -120,7 +120,7 @@
     "name": "Radio",
     "url": "https://smart-iptv.ru/radio.m3u",
     "active": true,
-    "priority": 3,
+    "priority": 2,
     "channels_count": 624,
     "notes": "",
     "last_checked": "2026-12-10"
@@ -138,7 +138,7 @@
     "name": "Dimonovich Radio",
     "url": "https://raw.githubusercontent.com/Dimonovich/TV/refs/heads/Dimonovich/FREE/RADIO.m3u",
     "active": true,
-    "priority": 3,
+    "priority": 2,
     "channels_count": 4543,
     "notes": "",
     "last_checked": "2026-12-10"
