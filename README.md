@@ -10,7 +10,7 @@
 
 | Плейлист | Описание | Прямая ссылка (URL) | Состав |
 | :--- | :--- | :--- | :--- |
-| **📡 Основной ТВ-лист** | **568** телеканалов и радиостанций (федеральные, часовые пояса, кинозалы, спорт, музыка, региональные, СНГ и 18+) с поддержкой EPG | `https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/GoodTV/GoodTV.m3u` | [Список каналов](GoodTV/CHANNELS.md) |
+| **📡 Основной ТВ-лист** | **576** телеканалов и радиостанций (федеральные, часовые пояса, кинозалы, спорт, музыка, региональные, СНГ и 18+) с поддержкой EPG | `https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/GoodTV/GoodTV.m3u` | [Список каналов](GoodTV/CHANNELS.md) |
 | **🎬 Медиатека** | Фильмы, мультфильмы, советская классика, документальные циклы («Следствие вели...», «Криминальная Россия») и сериалы | `https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/GoodTV/GoodTV_Mediateka.m3u` | [Каталог медиатеки](GoodTV/MEDIATEKA.md) |
 | **🛠️ Донорский лист** | Резервные и тестовые потоки основных каналов (для замены неработающих ссылок) | `https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/GoodTV/GoodTV_donor.m3u` | — |
 
