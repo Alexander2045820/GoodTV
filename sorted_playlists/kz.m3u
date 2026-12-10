@@ -1,0 +1,391 @@
+#EXTM3U url-tvg="https://epg.one/epg2.xml.gz"
+#EXTINF:-1 group-title="12.казахстан 🇰🇿", 31 Канал 🇰🇿
+http://smarty.oktv.kz/tvmiddleware/api/channel/url/?cid=6&device=android_stb&client_id=1&authkey=fceb15e8f73be3fd883c2ec490e8d0d69d989dd0b5a284e5c107902b9d2960465923bc93581ef74040c44e3a93d108388f1b8b9d6b89e2f39ea29efee8b72897&timezone=0
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/9135.png", Abai TV 🇰🇿
+https://abaitv-stream.qazcdn.com/abaitv/abaitv/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/9135.png", Abai TVᴴᴰ 🇰🇿
+http://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/9135.png", Abai TVᴴᴰ 🇰🇿
+https://abaitv-stream.qazcdn.com/abaitv/abaitv/tracks-v4a1/mono.ts.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/9135.png", Abai TVᴴᴰ 🇰🇿
+http://abaitv-stream.qazcdn.com/abaitv/abaitv/tracks-v4a1/mono.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png", Balapan Internationalᴴᴰ 🇰🇿
+http://194.190.78.80/Balapan/index.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png", Balapan Internationalᴴᴰ 🇰🇿
+https://live-3.otcnet.ru/Balapan/index.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/8964.png", Balapan Internationalᴴᴰ 🇰🇿
+https://qazaqstantv-stream.qazcdn.com/international/balapan/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/8964.png", Balapan Internationalᴴᴰ 🇰🇿
+https://qazaqstantv-stream.qazcdn.com/international/balapan/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://iptvx.one/picons/balapan.png", Balapanᴴᴰ 🇰🇿
+https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/9101.png", Jibek Joly 🇰🇿
+http://smarty.oktv.kz/tvmiddleware/api/channel/url/?cid=159&device=android_stb&client_id=1&authkey=fceb15e8f73be3fd883c2ec490e8d0d69d989dd0b5a284e5c107902b9d2960465923bc93581ef74040c44e3a93d108388f1b8b9d6b89e2f39ea29efee8b72897&timezone=0
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/kazakh-tv.png", Jibek Jolyᴴᴰ 🇰🇿
+https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/kazakh-tv.png", Jibek Jolyᴴᴰ 🇰🇿
+https://stream.qazcdn.net/ex6r514/jjtv/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿", QAZAQSTAN International HD
+http://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/9139.png", Qazaqstan Internationalᴴᴰ 🇰🇿
+https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/9139.png", Qazaqstan Internationalᴴᴰ 🇰🇿
+https://qazaqstantv-stream.qazcdn.com/international/international/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿", Qazaqstan 🇰🇿
+https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/8965.png", Qazaqstanᴴᴰ 🇰🇿
+https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/tracks-v4a1/mono.ts.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/8965.png", Qazaqstanᴴᴰ 🇰🇿
+https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://iptvx.one/picons/kazsport.png", Qazsportᴴᴰ
+http://217.154.10.99:2020/channel/2b15f108/index.m3u8?q=ac8328a8c05870646c45caa253710a85
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://s.oktv.kz/tvlogo/jibekjoly.png", Radio Jibek Jolyᴴᴰ 🇰🇿
+https://stream.qazcdn.net/ex6r514/D0Ik7bYjFJq/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://iptvx.one/picons/silk-way-cinema.png", Silk Way Cinemaᴴᴰ 🇰🇿
+https://stream.qazcdn.net/ex6r514/silkwaycinema/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://iptvx.one/picons/silk-way-cinema.png", Silk Way Cinemaᴴᴰ 🇰🇿
+https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://iptvx.one/picons/silk-way-cinema.png", Silk Way Cinemaᴴᴰ 🇰🇿
+https://stream.qazcdn.net/ex6r514/silkwaycinema/mono.ts.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://iptvx.one/picons/silkway.png", Silk Wayᴴᴰ 🇰🇿
+https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://veranzo.ru/other/icons/Silk Way.png", Silk Wayᴴᴰ 🇰🇿
+https://dash2.antik.sk/live/test_qazaq_tv_tizen/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/9105.png", TDK42 (Уральск) SD 🇰🇿
+https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://i.imgur.com/jTL6TvC.png", Ulytauᴴᴰ (Жезказган) 🇰🇿
+https://ulytau.tv/hls/master.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿", КТК SD 🇰🇿
+http://89.218.30.37/ktklive/live.hq/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿", КТК SD 🇰🇿
+http://wz-kt.ktk.kz/ktklive/live.hq/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿", КТК 🇰🇿
+http://wz-kt.ktk.kz/ktklive/live.lq/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿", КТКᴴᴰ 🇰🇿
+http://wz-kt.ktk.kz/ktklive/live.hd/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿", КТКᴴᴰ 🇰🇿
+http://89.218.30.37/ktklive/live.hd/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿", КТКᴴᴰ 🇰🇿
+http://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/chunklist_b6128000_slrus.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/7614.png", Мир 🇰🇿
+http://hubtv.ru/index.php?stream=aHR0cDovL3R2Y2RuMDEuZXNpbG5ldC5rei90di9taXIvaW5kZXgubTN1OA==
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/7615.png", МТРК (Петропавловск) 🇰🇿
+http://tvcdn01.esilnet.kz/tv/mtrk/index.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/7615.png", МТРК (Петропавловск) 🇰🇿
+https://tvcdn01.oktv.kz/tv/mtrk/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://cdn.server-iptv.live/logo/tv/mtrk-kz.png", МТРК (Петропавловск) 🇰🇿
+http://smarty.oktv.kz/tvmiddleware/api/channel/url/?cid=15&device=android_stb&client_id=1&authkey=fceb15e8f73be3fd883c2ec490e8d0d69d989dd0b5a284e5c107902b9d2960465923bc93581ef74040c44e3a93d108388f1b8b9d6b89e2f39ea29efee8b72897&timezone=0
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/7615.png", МТРК (Петропавловск) 🇰🇿
+https://tvcdn01.oktv.kz/tv/mtrk/index.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/7615.png", МТРК (Петропавловск) 🇰🇿
+https://tvcdn01.oktv.kz/tv/mtrk/tracks-v1a1/mono.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/7615.png", МТРК (Петропавловск) 🇰🇿
+http://tvcdn01.oktv.kz/tv/mtrk/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/7606.png", Новое SD 🇰🇿
+http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8xMy8yMDI1IDEyOjQ5OjM0IEFNJmhhc2hfdmFsdWU9SC9uVEJEcTFLeDhaRG83MFVwSVBDQT09JnZhbGlkbWludXRlcz00ODA=
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/7606.png", Новое SD 🇰🇿
+http://serv25.vintera.tv:8081/novoetv/nov_tv/chunks.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/7606.png", Новое SD 🇰🇿
+http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvNC8yMDI1IDI6NDk6MzYgUE0maGFzaF92YWx1ZT12Q1hScElvWmtORUJNNU91R1k1alNnPT0mdmFsaWRtaW51dGVzPTQ4MA==
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/7606.png", Новое SD 🇰🇿
+http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="https://iptvx.one/picons/novoe-televidenie.png", Новое SD 🇰🇿
+http://live.zhanafm.kz:8080/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b_output_0.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/9109.png", РИКА ТВ (Актобе) SD 🇰🇿
+https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
+#EXTINF:-1 group-title="12.казахстан 🇰🇿" tvg-logo="http://1lot.tv/ch/9109.png", РИКА ТВ (Актобе) SD 🇰🇿
+http://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 group-title="12.казахстан 🇰🇿", Хабар 24
+http://o1nbiadn.megatv.fun/iptv/PDS2THE2VHU8NZ/2225/index.m3u8
+#EXTINF:-1 group-title="4k video (vpn)" tvg-logo="https://pic.rtbcdn.ru/video/89/8c/898c76f0adc25c6f485396fbc5fa22fa.jpg", Казахстан 4K
+https://river-4-456.rtbcdn.ru/hls-vod/ZOKiWbTBOVxmYbr7ouCZsg/1797018820/3310/0x5000c500e9be79f9/1286e9b3e6064e11a141cb8d5289ce62.mp4.m3u8?i=3840x2160_21172&streams=v1a1
+#EXTINF:-1 group-title="60.ib6vzaug.rostelekom*", Setanta Qazaqstan HD
+http://ib6vzaug.rostelekom.xyz/iptv/QGP3QXDP95UFB4/2399/index.m3u8
+#EXTINF:-1 group-title="Cinerama", Qazaqstan TV
+https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Cinerama" tvg-logo="http://rafail1982.uz/logo/Хабар 24.png", Хабар 24
+https://stream8.cinerama.uz/1408/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Itv.uz (🇺🇿)" tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/2023/04/18//9ae8b2d0eae85af6fd49277616dc9b13-q-500x500.jpeg", Хабар 24 KZ
+https://iptv.itv.uz/hls/live/t/Tv1R0j_qiDVOPTFyYMaRuQ/e/1796976504/1408/index.m3u8?ip=2.59.161.252
+#EXTINF:-1 group-title="Test (vpn)", Qazaqstan KZ
+https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  1 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/JE2QjYu7Ve8beB6P8QSCRw/1710977803/Patrulq_1_sezon_-_1_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  10 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/QNkoCzhHQby9Jaqws9I6ug/1710977845/Patrulq_1_sezon_-_10_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  100 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_20_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  101 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_1_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  102 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_2_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  103 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_3_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  104 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_4_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  105 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_5_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  106 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_6_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  107 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_7_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  108 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_8_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  109 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_9_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  11 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/ReMo-bcRpnVblzlTEREEvQ/1710978039/Patrulq_1_sezon_-_11_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  110 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_10_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  111 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_11_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  112 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_12_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  113 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_13_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  114 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_14_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  115 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_15_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  116 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_16_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  117 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_17_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  118 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_18_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  119 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_19_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  12 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/ReMo-bcRpnVblzlTEREEvQ/1710978039/Patrulq_1_sezon_-_12_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  120 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/xo7mCRQkIKd_P89yRxoI8g/1710981093/Patrulq_6_sezon_-_20_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  13 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/ReMo-bcRpnVblzlTEREEvQ/1710978039/Patrulq_1_sezon_-_13_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  14 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/ReMo-bcRpnVblzlTEREEvQ/1710978039/Patrulq_1_sezon_-_14_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  15 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/ReMo-bcRpnVblzlTEREEvQ/1710978039/Patrulq_1_sezon_-_15_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  16 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/ReMo-bcRpnVblzlTEREEvQ/1710978039/Patrulq_1_sezon_-_16_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  17 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/ReMo-bcRpnVblzlTEREEvQ/1710978039/Patrulq_1_sezon_-_17_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  18 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/ReMo-bcRpnVblzlTEREEvQ/1710978039/Patrulq_1_sezon_-_18_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  19 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/ReMo-bcRpnVblzlTEREEvQ/1710978039/Patrulq_1_sezon_-_19_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  2 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/dtjkrbzgMdbc4GYomyfLTA/1710977832/Patrulq_1_sezon_-_2_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  20 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/ReMo-bcRpnVblzlTEREEvQ/1710978039/Patrulq_1_sezon_-_20_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  21 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_1_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  22 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_2_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  23 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_3_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  24 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_4_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  25 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_5_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  26 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_6_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  27 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_7_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  28 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_8_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  29 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_9_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  3 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/QNkoCzhHQby9Jaqws9I6ug/1710977845/Patrulq_1_sezon_-_3_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  30 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_10_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  31 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_11_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  32 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_12_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  33 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_13_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  34 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_14_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  35 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_15_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  36 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_16_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  37 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_17_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  38 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_18_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  39 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_19_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  4 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/QNkoCzhHQby9Jaqws9I6ug/1710977845/Patrulq_1_sezon_-_4_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  40 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/v3AvvMpQ3ibcpeAtNr22Qw/1710980601/Patrulq_2_sezon_-_20_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  41 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/cqM1EgkGEP69Nh4ZlYUPmQ/1710983119/Patrulq_3_sezon_-_1_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  42 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/cqM1EgkGEP69Nh4ZlYUPmQ/1710983119/Patrulq_3_sezon_-_2_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  43 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/cqM1EgkGEP69Nh4ZlYUPmQ/1710983119/Patrulq_3_sezon_-_3_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  44 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/cqM1EgkGEP69Nh4ZlYUPmQ/1710983119/Patrulq_3_sezon_-_4_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  45 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/cqM1EgkGEP69Nh4ZlYUPmQ/1710983119/Patrulq_3_sezon_-_5_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  46 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/cqM1EgkGEP69Nh4ZlYUPmQ/1710983119/Patrulq_3_sezon_-_6_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  47 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/cqM1EgkGEP69Nh4ZlYUPmQ/1710983119/Patrulq_3_sezon_-_7_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  48 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/cqM1EgkGEP69Nh4ZlYUPmQ/1710983119/Patrulq_3_sezon_-_8_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  49 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/cqM1EgkGEP69Nh4ZlYUPmQ/1710983119/Patrulq_3_sezon_-_9_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  5 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/QNkoCzhHQby9Jaqws9I6ug/1710977845/Patrulq_1_sezon_-_5_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  50 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/HtPqtExT6t8rdRnyMYK2Nw/1710983610/Patrulq_3_sezon_-_10_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  51 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/HtPqtExT6t8rdRnyMYK2Nw/1710983610/Patrulq_3_sezon_-_11_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  52 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/sQ3BhzuLgYwLBx3TNJCb4A/1710983640/Patrulq_3_sezon_-_12_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  53 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/sQ3BhzuLgYwLBx3TNJCb4A/1710983640/Patrulq_3_sezon_-_13_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  54 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/sQ3BhzuLgYwLBx3TNJCb4A/1710983640/Patrulq_3_sezon_-_14_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  55 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/sQ3BhzuLgYwLBx3TNJCb4A/1710983640/Patrulq_3_sezon_-_15_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  56 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/sQ3BhzuLgYwLBx3TNJCb4A/1710983640/Patrulq_3_sezon_-_16_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  57 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/sQ3BhzuLgYwLBx3TNJCb4A/1710983640/Patrulq_3_sezon_-_17_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  59 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/sQ3BhzuLgYwLBx3TNJCb4A/1710983640/Patrulq_3_sezon_-_19_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  6 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/QNkoCzhHQby9Jaqws9I6ug/1710977845/Patrulq_1_sezon_-_6_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  60 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/sQ3BhzuLgYwLBx3TNJCb4A/1710983640/Patrulq_3_sezon_-_20_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  61 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/9FwgWspOt49OTuanSyMxsg/1710982225/Patrulq_4_sezon_-_1_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  62 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/9FwgWspOt49OTuanSyMxsg/1710982225/Patrulq_4_sezon_-_2_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  63 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/9FwgWspOt49OTuanSyMxsg/1710982225/Patrulq_4_sezon_-_3_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  64 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/9FwgWspOt49OTuanSyMxsg/1710982225/Patrulq_4_sezon_-_4_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  65 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/9FwgWspOt49OTuanSyMxsg/1710982225/Patrulq_4_sezon_-_5_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  66 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/9FwgWspOt49OTuanSyMxsg/1710982225/Patrulq_4_sezon_-_6_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  67 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/9FwgWspOt49OTuanSyMxsg/1710982225/Patrulq_4_sezon_-_7_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  68 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/9FwgWspOt49OTuanSyMxsg/1710982225/Patrulq_4_sezon_-_8_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  69 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_9_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  7 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/QNkoCzhHQby9Jaqws9I6ug/1710977845/Patrulq_1_sezon_-_7_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  70 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_10_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  71 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_11_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  72 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_12_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  73 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_13_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  74 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_14_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  75 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_15_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  76 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_16_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  77 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_17_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  78 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_18_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  79 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_19_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  8 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/QNkoCzhHQby9Jaqws9I6ug/1710977845/Patrulq_1_sezon_-_8_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  80 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/yeVb0JezmZaoAiB5eLQ5rw/1710981873/Patrulq_4_sezon_-_20_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  81 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_1_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  82 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_2_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  83 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_3_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  84 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_4_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  85 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_5_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  86 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_6_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  87 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_7_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  88 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_8_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  89 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_9_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  9 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/QNkoCzhHQby9Jaqws9I6ug/1710977845/Patrulq_1_sezon_-_9_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  90 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_10_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  91 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_11_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  92 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_12_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  93 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_13_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  94 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_14_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  95 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_15_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  96 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_16_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  97 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_17_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  98 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_18_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Патруль  99 серия (2015|Казахстан)
+https://o8.anwap.be/serials/oshls/K7xDxPTTioN-WWStpQ1-MQ/1710981431/Patrulq_5_sezon_-_19_seriya_(anwap.org).m3u8
+#EXTINF:-1 group-title="Новости" tvg-logo="https://m.media-amazon.com/images/I/71q8sOMPwHL.png", Aaj Ki Khabar (1080p)
+https://stream.ottlive.co.in/aajkikhabar/index.m3u8
+#EXTINF:-1 group-title="Новости" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARKHABAR/images/LOGO_HD/LOGO_HD_image.png", Har Khabar (576p)
+https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="Новости" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HINDI_KHABAR/images/LOGO_HD/image.png", Hindi Khabar (1080p)
+https://livingindiaottlive.akamaized.net/hindikhabar/index.m3u8
+#EXTINF:-1 group-title="Новости" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Khabar_Fast.png", Khabar Fast (576p)
+https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 group-title="Новости" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mahuakhabar.png", Mahua Khabar (1080p)
+https://cdn.ottlive.co.in/mahuakhabar/index.m3u8
+#EXTINF:-1 group-title="Новости" tvg-logo="https://i.imgur.com/HNsg5Px.png", Pratham Khabar 24x7 (576p)
+https://livelegitpro.in/hls2/newstime/index.m3u8
+#EXTINF:-1 group-title="Радио", Радио Mix FM (Хабаровск)
+http://radio.gubernia.com:8000/radio4
+#EXTINF:-1 group-title="Радио", Радио Хорошего Настроения (Хабаровск)
+http://188.93.129.110:8000/fm1018
+#EXTINF:-1 group-title="Региональные", 6 ТВ | Хабаровский край
+https://s97982.cdn.ngenix.net/hls/CH_R27_6TV/variant.m3u8
+#EXTINF:-1 group-title="Региональные", JTV | Казахстан
+https://stream8.cinerama.uz/1488/index.m3u8
+#EXTINF:-1 group-title="Региональные", Губерния | Хабаровский край
+https://s97982.cdn.ngenix.net/hls/CH_R27_GUBERNYA/variant.m3u8
+#EXTINF:-1 group-title="Региональные", Новое | Казахстан
+https://serv25.vintera.tv/novoetv/nov_tv/playlist.m3u8
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://www.gubernia.com/projects/wp-content/uploads/2018/09/36240639_1930710220312625_2332829383951122432_n.png", НТК Губерния (Хабаровск)
+http://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
+#EXTINF:-1 group-title="Региональные", Хабар 24 | Казахстан
+https://stream8.cinerama.uz/1408/index.m3u8
+#EXTINF:-1 group-title="Россия 1. регионы", Россия 1 HD. Хабаровск
+https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
+#EXTINF:-1 group-title="Россия 24. регионы", Россия 24. Хабаровск
+https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia24-sd/index.m3u8
+#EXTINF:-1 group-title="С сайтов (vpn)", QAZAQSTAN
+https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Спорт", Setanta Qazaqstan HD
+http://92ab73da.rossteleccom.net/iptv/49PFYMAEQPZEG5/2399/index.m3u8
+#EXTINF:-1 group-title="𝓧𝓪ль𝓑𝓪* 🐈", Хабар HD
+http://o1nbiadn.megatv.fun/iptv/PDS2THE2VHU8NZ/2223/index.m3u8
+#EXTINF:-1 group-title="🌌 россия геоблок 🌌" tvg-logo="https://i.ibb.co/tHtfQY1/resize-54.png", ОТР (+6) Хабаровск
+https://s97982.cdn.ngenix.net/hls/CH_R27_OTT_DV_HVSK_OTR/variant.m3u8?version=2
+#EXTINF:-1 group-title="🌐 региональное тв 🌐" tvg-logo="https://i.ibb.co/5gwQJ2Rc/image-46.png", Комсомольское время 6ТВ (Хабаровск)
+https://s97982.cdn.ngenix.net/hls/CH_R27_6TVKMS/variant.m3u8

@@ -1,0 +1,79 @@
+#EXTM3U url-tvg="https://epg.one/epg2.xml.gz"
+#EXTINF:-1 group-title="*test 🇺🇦", ICTV 2 HD
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/15235/index.m3u8
+#EXTINF:-1 group-title="*test 🇺🇦" tvg-logo="http://ru1.plist.link/plepg/img/channels/146.png?6a845116896bb", UA | Setanta Sports Ukraine HD
+http://ru1.plist.link:3355/RNaoWLSkV5b2146/index.m3u8?token=nLVo5iYzf6PuKC_59pJYa3nTUajvBD3WDPAx27NuPQQKaHQgm0B2K0SEllR21p9C.zmeich
+#EXTINF:-1 group-title="*test 🇺🇦" tvg-logo="http://ru1.plist.link/plepg/img/channels/333.png?6a845116896bb", UA | Setanta Sports+ Ukraine HD
+http://ru1.plist.link:3355/RNaoWLSkV5b4333/index.m3u8?token=nLVo5iYzf6PuKC_59pJYa4nwfxG24sMVPN1Vv4R119DWKJ-cELPYF_E4S1PsMSWA.zmeich
+#EXTINF:-1 group-title="11.𝕐𝕜𝕡𝕒їℍ𝕒 🇺🇦" tvg-logo="http://1lot.tv/ch/5582.png", 1+1 Марафонᴴᴰ
+https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
+#EXTINF:-1 group-title="4k video (vpn)" tvg-logo="https://pic.rtbcdn.ru/video/a3/3a/a33a36b9be68bc6b4ad150808171b434.jpg", Украина 4K
+https://river-4-481.rtbcdn.ru/hls-vod/lWb6aoUujYTfXBnsUzTpFw/1797018819/1889/0x5000c500e4dc0b83/08414c457fec4d4a9cb5a38cacd30aee.mp4.m3u8?i=3840x2160_19592&streams=v1a1
+#EXTINF:-1 group-title="Auto" tvg-logo="https://i.imgur.com/4m6ZnU3.png", Avtoradio Ukraine
+http://138.201.201.47//playlist.php?id=avtoradio_fm
+#EXTINF:-1 group-title="Religious" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png", EWTN Ukraine (1080p)
+https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
+#EXTINF:-1 group-title="Test ⓵", 1+1 International UA
+https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Барышня и кулинар" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", Лечо с кабачками - ростбиф с цветной капустой и грибами - салат из бобовых - огурцы и помидоры "по-милявски"
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/hd1440/117/864.mp4
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", 1+1 Дома (2014|Украина)
+https://o2.anwap.be/ohls/aSGBvRuLg3Ljfjgj7B28oQ/1710486633/Doma-9798_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", 4 дня в мае (2011|Украина)
+https://o1.anwap.be/ohls/tUzmKXHUWGArCWHapOzvAQ/1710530540/4_dnya_v_mae-4785_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", DZIDZIO: Первый раз (2018|Украина)
+https://o3.anwap.be/ohls/2YM_pyiUYl4XWCo_jtUXfA/1710492884/DZIDZIO_Pervyj_raz-21489_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg", Viasat Kino (Ukraine)
+http://138.201.201.47/playlist.php?id=viasat_kino
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", Вечера на хуторе близ Диканьки (2001|Украина)
+https://o6.anwap.be/ohls/nCrfhzFsBl6Fo9rRq2jrDQ/1710529607/Vechera_na_hutore_bliz_Dikanqki-34057_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", выходи – не плачь (2008|Украина)
+https://o3.anwap.be/ohls/RgWv15_LtCkMuAwqAxBJzg/1710494666/Zahodi__ne_bojsya_vyhodi__ne_plachq-21189_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", Даниил (2009|Украина) (Перевод:Гоблина)
+https://o1.anwap.be/ohls/Jvk1cXxfOxVopMHQVjclFw/1710496496/Daniil-7307_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", Дед (2011|Украина)
+https://o1.anwap.be/ohls/YTlUbezmL3qxTwii_RnWQw/1710495307/Ded-7154_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", Захар Беркут (2019|Украина)
+https://o5.anwap.be/ohls/mNZJ50kQ-k3c3dKLQf638A/1710530299/Zahar_Berkut-24537_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", Звезды по обмену (2021|Украина)
+https://o8.anwap.be/ohls/VGAMVKhBh_fQce5dJLU0jg/1710493218/Zvezdy_po_obmenu-39559_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzukantv.at.ua/LOGO/mediateka.png", Иван Сила (2013|Украина)
+https://o2.anwap.be/ohls/ICU6zeeazRnoW5SNnFkK4Q/1710530758/Ivan_Sila-11137_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Инфоголик (2017|Украина)
+https://o1.anwap.be/ohls/NSEOPCYwx58NQZ9TUvEUWw/1710486737/Infogolik-17081_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Киборги (2017|Украина)
+https://o1.anwap.be/ohls/cN9elrVE_LWgJxz_0dbVqg/1710491956/Kiborgi-18896_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Кошмарный директор или школа №5 (2019|Украина)
+https://o4.anwap.be/ohls/QbLqtTB4LIvFnKUyFgCRYA/1710492422/Koshmarnyj_direktor_ili_shkola_5-25654_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Кушать подано! (2005|Украина)
+https://o7.anwap.be/ohls/S4_cAwEbUcHRZVXw11xw6g/1710493382/Kushatq_podano-38373_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Мавка. Лесная песня (2022|Украина)
+https://o7.anwap.be/ohls/dvpMIhwNOtoCZMz1JJeV0g/1710492615/Mavka._Lesnaya_pesnya-38693_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Мечтать не вредно (2012|Украина)
+https://o2.anwap.be/ohls/u-XnaedllTyEZEkxKJhmFg/1710530591/Mechtatq_ne_vredno-7616_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Мой папа летчик (2013|Украина)
+https://o8.anwap.be/ohls/k25jBXiGSctWTZDrLMVBmQ/1710529722/Moj_papa_letchik-41106_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Она (2018|Украина)
+https://o4.anwap.be/ohls/ikHKGBohTppJSMwAqj13bA/1710492540/YA_Ty_On_Ona-29422_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Про Алика и Лёлика (2008|Украина)
+https://o1.anwap.be/ohls/R2LsNTjWKVxdIq47LsnPMA/1710486545/Pro_Alika_i_Lyolika-5037_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Пять лет и один день (2012|Украина)
+https://o1.anwap.be/ohls/tvB2OSSeYmYfR-qyfyCj6A/1710494870/Pyatq_let_i_odin_denq-6955_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Свингеры (2018|Украина)
+https://o2.anwap.be/ohls/8udI1Pg_GLo5vNrXE6TFEg/1710493145/Svingery-19634_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Свингеры 2 (2018|Украина)
+https://o3.anwap.be/ohls/RcgAPkH74PlKCpIaTrIEcg/1710493120/Svingerynbsp2-22600_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Соседка (2022|Украина)
+https://o8.anwap.be/ohls/6Xy5LxJQdCyWNdHTk2fiag/1710493300/Sosedka-38786_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Украина)
+https://o1.anwap.be/ohls/r-v5VPdUIbzv-4ISlyqrRg/1710486214/Lyubovq_v_bolqshom_gorode_3-10004_(anwap.org).m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://suzustv.clan.su/Logo/mediateka.png", Украина)
+https://o2.anwap.be/ohls/aIeASCS4QFWcTzXSm_1afg/1710486255/Lyubovq_v_bolqshom_gorode-9959_(anwap.org).m3u8
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Music_Box_UA_%282018%29.svg/960px-Music_Box_UA_%282018%29.svg.png", Music Box Polska Ukraine
+http://777905.live.tvstitch.com/playlist.m3u8?master=57&source=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9NdXNpYy1Cb3gvdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4P3Rva2VuPWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpqYUdGdWJtVnNYMmxrSWpvMU55d2lZMmhoYm01bGJGOXVZVzFsSWpvaVRYVnphV01nUW05NElpd2lhWEFpT2lJeE56Z3VNVE0yTGpReUxqSXlNQ0lzSW1OdmRXNTBjbmtpT2lKVmEzSmhhVzVsSWl3aWRYTmxjbDlwWkNJNk56UXdOeXdpZFhObGNsOXdhRzl1WlNJNklpc3pPREE1TXpBNU5qYzBNak1pTENKMWMyVnlYM0p2YkdWeklqcGJJbU5zYVdWdWRDSmRMQ0p3Y205bWFXeGxYMmxrSWpvMk5EY3hMQ0p6WlhOemFXOXVYMmxrSWpvaVpEQXdPVFppWmpndE1qTmxOUzAwWldVMkxXSmxNelV0Wmpnd09ETTVaV1k1WkRnMElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hPRFV4TmpkOS5nYUo1WGRxTjJ3djY2SnFxYldnX0dGUzY3V3lZVEVOc0JQa3VpcU1sNTVN
+#EXTINF:-1 group-title="Федеральные" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a9/%D0%9A%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D1%82_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0_%282025%29.png", Konkurent Ukraine
+http://775065.live.tvstitch.com/playlist.m3u8?master=311&source=aHR0cHM6Ly9obHMtY2RuMi5keXZ5YXBwLmNvbS9rb25rdXJlbnQtdWtyYWluYS90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg/dG9rZW49ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmphR0Z1Ym1Wc1gybGtJam96TVRFc0ltTm9ZVzV1Wld4ZmJtRnRaU0k2SWx4MU1EUXhZVngxTURRelpWeDFNRFF6WkZ4MU1EUXpZVngxTURRME0xeDFNRFEwTUZ4MU1EUXpOVngxTURRelpGeDFNRFEwTWlCY2RUQTBNak5jZFRBME0yRmNkVEEwTkRCY2RUQTBNekJjZFRBME5UZGNkVEEwTTJSY2RUQTBNekFpTENKcGNDSTZJakUzT0M0eE16WXVOREl1TWpJd0lpd2lZMjkxYm5SeWVTSTZJbFZyY21GcGJtVWlMQ0oxYzJWeVgybGtJam8zTkRBM0xDSjFjMlZ5WDNCb2IyNWxJam9pS3pNNE1Ea3pNRGsyTnpReU15SXNJblZ6WlhKZmNtOXNaWE1pT2xzaVkyeHBaVzUwSWwwc0luQnliMlpwYkdWZmFXUWlPalkwTnpFc0luTmxjM05wYjI1ZmFXUWlPaUprTURBNU5tSm1PQzB5TTJVMUxUUmxaVFl0WW1Vek5TMW1PREE0TXpsbFpqbGtPRFFpTENKbGJuWnBjbTl1YldWdWRDSTZJbkJ5YjJSMVkzUnBiMjRpTENKd2JHRjBabTl5YlNJNklrUmxjMnQwYjNBaUxDSjFjMlZ5WDJGblpXNTBJam9pVFc5NmFXeHNZVnd2TlM0d0lDaFhhVzVrYjNkeklFNVVJREV3TGpBN0lGZHBialkwT3lCNE5qUXBJRUZ3Y0d4bFYyVmlTMmwwWEM4MU16Y3VNellnS0V0SVZFMU1MQ0JzYVd0bElFZGxZMnR2S1NCRGFISnZiV1ZjTHpFMU1pNHdMakF1TUNCVFlXWmhjbWxjTHpVek55NHpOaUlzSW1WNGNDSTZNVGM0T0RNek5qTXdOSDAuOGgzdDlhSkFPUjh0djhvX0NZWjlDbHVuaTVvZ2NiRVFVcC1SbThlcUMwNA==
+#EXTINF:-1 group-title="𝓧𝓪ль𝓑𝓪* 🐈", Setanta Ukraine HD
+http://jpqmdtum.megogo.xyz/iptv/83HUZRHVU7LZA2/15183/index.m3u8
+#EXTINF:-1 group-title="𝓧𝓪ль𝓑𝓪* 🐈", Setanta Ukraine Plus HD
+http://jpqmdtum.megogo.xyz/iptv/83HUZRHVU7LZA2/5068/index.m3u8
