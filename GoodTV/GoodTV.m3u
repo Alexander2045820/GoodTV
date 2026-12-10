@@ -1059,7 +1059,7 @@ http://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 #EXTINF:-1 group-title="Казахстан", Balapan International
 https://qazaqstantv-stream.qazcdn.com/international/balapan/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Казахстан" tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/kazakh-tv.png", Jibek Jolyᴴᴰ 🇰🇿
+#EXTINF:-1 group-title="Казахстан", Jibek Joly
 https://stream.qazcdn.net/ex6r514/jjtv/tracks-v3a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Казахстан", JTV
 https://stream8.cinerama.uz/1488/index.m3u8
