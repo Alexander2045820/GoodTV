@@ -685,6 +685,10 @@ https://dorognoe.hostingradio.ru/radio
 https://ic1.radiosignal.one/vanya
 #EXTINF:-1 group-title="Радио", Пионер FM
 https://listen10.myradio24.com/pionerfm
+#EXTINF:-1 group-title="Радио", Радио Mix FM
+http://radio.gubernia.com:8000/radio4
+#EXTINF:-1 group-title="Радио", Радио Хорошего Настроения
+http://188.93.129.110:8000/fm1018
 #EXTINF:-1 group-title="Радио", Dance One
 https://strm112.1.fm/dance_mobile_mp3?aw_0_req.gdpr=true&listenerid=1743001209878_0.01621769389726002&awparams=companionAds%3Atrue
 #EXTINF:-1 group-title="Радио", Trance Hits
@@ -1049,12 +1053,34 @@ https://ngtrk.dc.beltelecom.by/vtv/_definst_/vitebsk.stream/playlist.m3u8
 http://86.57.177.44:8110/intex
 #EXTINF:-1 group-title="Грузия", 1TV
 https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+#EXTINF:-1 group-title="Казахстан", Abai TV
+http://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
+#EXTINF:-1 group-title="Казахстан", Balapan
+https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
+#EXTINF:-1 group-title="Казахстан", Balapan International
+https://qazaqstantv-stream.qazcdn.com/international/balapan/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/kazakh-tv.png", Jibek Jolyᴴᴰ 🇰🇿
+https://stream.qazcdn.net/ex6r514/jjtv/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан", JTV
+https://stream8.cinerama.uz/1488/index.m3u8
+#EXTINF:-1 group-title="Казахстан", Qazaqstan
+https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
+#EXTINF:-1 group-title="Казахстан", Qazaqstan International
+http://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
+#EXTINF:-1 group-title="Казахстан", Radio Jibek Joly
+https://stream.qazcdn.net/ex6r514/D0Ik7bYjFJq/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан", Setanta Qazaqstan
+http://ib6vzaug.rostelekom.xyz/iptv/QGP3QXDP95UFB4/2399/index.m3u8
+#EXTINF:-1 group-title="Казахстан", Silk Way Cinema
+https://stream.qazcdn.net/ex6r514/silkwaycinema/mono.ts.m3u8
+#EXTINF:-1 group-title="Казахстан", TDK42
+https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
+#EXTINF:-1 group-title="Казахстан", Ulytau
+https://ulytau.tv/hls/master.m3u8
 #EXTINF:-1 group-title="Казахстан", МТРК
 https://tvcdn01.oktv.kz/tv/mtrk/index.m3u8
 #EXTINF:-1 group-title="Казахстан", КТК
 https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
-#EXTINF:-1 group-title="Казахстан", Qazaqstan
-https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 #EXTINF:-1 group-title="Казахстан", Новое
 https://serv25.vintera.tv/novoetv/nov_tv/playlist.m3u8
 #EXTINF:-1 group-title="Казахстан", Рика
