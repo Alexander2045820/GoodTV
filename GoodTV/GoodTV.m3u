@@ -243,57 +243,57 @@ http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tayna.png", Тайна
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490&scheme=https
 
-#EXTINF:-1 group-title="Кинозалы", Танцы 1
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/dance.png", Танцы 1
 https://rpn3.bozztv.com/dvrfl07/ushba98/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Танцы 2
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/dance.png", Танцы 2
 https://rpn3.bozztv.com/dvrfl07/ushba97/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Танцы 3
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/dance.png", Танцы 3
 https://rpn3.bozztv.com/dvrfl07/ushba56/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Тик Ток
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/Tik-Tok.png", Тик Ток
 https://rpn3.bozztv.com/dvrfl07/ushba61/index.m3u8
-#EXTINF:-1 group-title="Кинозалы", Gameplay трейлеры
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/Gameplay.png", Gameplay трейлеры
 https://rpn3.bozztv.com/dvrfl07/ushba44/index.m3u8
-#EXTINF:-1 group-title="Кинозалы", Музыка 1
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Музыка 1
 https://rpn3.bozztv.com/dvrfl07/ushba-t1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Музыка 2
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Музыка 2
 https://rpn3.bozztv.com/dvrfl07/ushba-t2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Музыка 3
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Музыка 3
 https://rpn3.bozztv.com/dvrfl07/ushba-t3/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Музыка 4
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Музыка 4
 https://rpn3.bozztv.com/dvrfl07/ushba-t4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Музыка 6
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Музыка 6
 https://rpn3.bozztv.com/dvrfl07/ushba-monj/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Музыка 7
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Музыка 7
 https://rpn3.bozztv.com/dvrfl07/ushba-m3/index.m3u8
-#EXTINF:-1 group-title="Кинозалы", Музыка 8
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Музыка 8
 https://rpn3.bozztv.com/dvrfl07/ushba66/index.m3u8
-#EXTINF:-1 group-title="Кинозалы", Музыка 9
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Музыка 9
 https://rpn3.bozztv.com/dvrfl07/ushba-RogerWaters/index.m3u8
-#EXTINF:-1 group-title="Кинозалы", Музыка 10
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Музыка 10
 https://rpn3.bozztv.com/dvrfl07/ushba-t5/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Музыка 11
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Музыка 11
 https://rpn3.bozztv.com/dvrfl07/ushba-m2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Blues Music
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Blues Music
 https://rpn3.bozztv.com/dvrfl07/ushba0/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Midnight Lust Music
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Midnight Lust Music
 https://rpn3.bozztv.com/dvrfl07/ushba-midnightlustmusic/index.m3u8
-#EXTINF:-1 group-title="Кинозалы", Mafia
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Mafia
 https://rpn3.bozztv.com/dvrfl07/ushba-mafia/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Kpop Play TV
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/music.png", Kpop Play TV
 https://rpn3.bozztv.com/dvrfl07/ushba-m4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Мода 1
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/fashion.png", Мода 1
 https://rpn3.bozztv.com/dvrfl07/ushba-t8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Мода 2
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/fashion.png", Мода 2
 https://rpn3.bozztv.com/dvrfl07/ushba-m6/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Мода 3
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/fashion.png", Мода 3
 https://rpn3.bozztv.com/dvrfl07/ushba-m7/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Мода 4
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/fashion.png", Мода 4
 https://rpn3.bozztv.com/dvrfl07/ushba-m8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Мода 5
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/fashion.png", Мода 5
 https://rpn3.bozztv.com/dvrfl07/ushba-m9/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Мода 6
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/fashion.png", Мода 6
 https://rpn3.bozztv.com/dvrfl07/ushba-m1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кинозалы", Ai Video
+#EXTINF:-1 group-title="Кинозалы" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/ai-video.png", Ai Video
 https://rpn3.bozztv.com/dvrfl07/ushba-aivideo/index.m3u8
 
 #EXTINF:-1 group-title="Кинозалы НТВ" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20250926/sp_vert_live8.jpg", Скорая помощь
