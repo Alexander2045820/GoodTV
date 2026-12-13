@@ -210,37 +210,37 @@ https://stream.smotrim.ru/hls2/solovievlive/playlist_3.m3u8
 #EXTINF:-1 group-title="Новости" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tass.png", ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.m3u8
 
-#EXTINF:-1 group-title="Кино", .Red
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/red.png", .Red
 http://176.100.46.245:90/red/index.m3u8
-#EXTINF:-1 group-title="Кино", Арт
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/art.png", Арт
 http://185.23.80.23:8080/ART/index.m3u8
-#EXTINF:-1 group-title="Кино", Дом Кино
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/domkino.png", Дом Кино
 https://streaming.televizor-24-tochka.ru/live/44.m3u8
-#EXTINF:-1 group-title="Кино", Киносемья
-http://185.121.1.163:8083/Kinosemya/index.m3u8
-#EXTINF:-1 group-title="Кино", Киноман
-http://185.121.1.163:8083/Kinoman/index.m3u8
-#EXTINF:-1 group-title="Кино", КиноСезон
-http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
-#EXTINF:-1 group-title="Кино", Классика Кино
-https://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
-#EXTINF:-1 group-title="Кино", Мосфильм. Золотая коллекция
-http://185.121.1.163:8083/Mosfilm/index.m3u8
-#EXTINF:-1 group-title="Кино", Русский иллюзион
-http://185.46.16.239:8000/Russkiy_Illyuzion
-#EXTINF:-1 group-title="Кино", Иллюзион+
-http://185.46.16.239:8000/Illyuzion+
-#EXTINF:-1 group-title="Кино", Кино ТВ
-http://185.46.16.239:8000/Kino_TV
-#EXTINF:-1 group-title="Кино", Еврокино
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/evrokino.png", Еврокино
 http://185.46.16.239:8000/Yevrokino
-#EXTINF:-1 group-title="Кино", Наше Новое Кино
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/illuzion-plus.png", Иллюзион+
+http://185.46.16.239:8000/Illyuzion+
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/kinosemiya.png", Киносемья
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/kinoman.png", Киноман
+http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/kinosezon.png", КиноСезон
+http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/klassika-kino.png", Классика Кино
+https://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/mosfilm.png", Мосфильм. Золотая коллекция
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/russky-illuzion.png", Русский иллюзион
+http://185.46.16.239:8000/Russkiy_Illyuzion
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/kino-tv.png", Кино ТВ
+http://185.46.16.239:8000/Kino_TV
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/nashe-novoe-kino.png", Наше Новое Кино
 http://185.46.16.239:8000/Nickelodeon
-#EXTINF:-1 group-title="Кино", Киномикс
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/kinomiks.png", Киномикс
 http://185.46.16.239:8000/Fox_Life_HD
-#EXTINF:-1 group-title="Кино", Советское кино
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/sovkino.png", Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
-#EXTINF:-1 group-title="Кино", Тайна
+#EXTINF:-1 group-title="Кино" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tayna.png", Тайна
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490&scheme=https
 
 #EXTINF:-1 group-title="Кинозалы", Танцы 1
