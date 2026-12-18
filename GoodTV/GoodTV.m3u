@@ -311,9 +311,9 @@ https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="Кинозалы НТВ" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/shef.jpg",Шеф
 https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/rewind-240.ts.m3u8
 
-#EXTINF:-1 group-title="Кинозалы RUTUBE" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/amazon.png",Amazon Prime Video mans' club
+#EXTINF:-1 group-title="Кинозалы RUTUBE" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/amazon.jpg",Amazon Prime Video mans' club
 https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=m7CoFYSRFYH4DG3JU9bYCw&e=2094731313&scheme=https
-#EXTINF:-1 group-title="Кинозалы RUTUBE" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/amazon.png",Amazon Prime Video Romance
+#EXTINF:-1 group-title="Кинозалы RUTUBE" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/amazon.jpg",Amazon Prime Video Romance
 https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=uo-x-TQrJ0ZPoPDV1k3vEQ&e=2094731313&scheme=https
 #EXTINF:-1 group-title="Кинозалы RUTUBE" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/appletv.png",Apple TV+Action Time
 https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=o3Anj7zG3Dmrpbt4pYFhyg&e=2094731310&scheme=https
