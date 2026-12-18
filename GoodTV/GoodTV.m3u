@@ -370,17 +370,17 @@ https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=Z_
 #EXTINF:-1 group-title="Кинозалы RUTUBE" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/movies.png",Экшн фильмы
 https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=c7MqiSLxhRpuGTfzh4oyQw&e=2094731309&scheme=https
 
-#EXTINF:-1 group-title="Кинозалы Смотрим",Смотрим 100% Детское
+#EXTINF:-1 group-title="Кинозалы Смотрим" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/smotrim-100-detskoe.png",Смотрим 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
-#EXTINF:-1 group-title="Кинозалы Смотрим",Смотрим 100% Классика
+#EXTINF:-1 group-title="Кинозалы Смотрим" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/smotrim-100-klassika.png",Смотрим 100% Классика
 https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
-#EXTINF:-1 group-title="Кинозалы Смотрим",Смотрим 100% Любовь
+#EXTINF:-1 group-title="Кинозалы Смотрим" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/smotrim-100-lubov.png",Смотрим 100% Любовь
 https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
-#EXTINF:-1 group-title="Кинозалы Смотрим",Смотрим 100% Мужское
+#EXTINF:-1 group-title="Кинозалы Смотрим" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/smotrim-100-muzhskoe.png",Смотрим 100% Мужское
 https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
-#EXTINF:-1 group-title="Кинозалы Смотрим",Смотрим 100% Праздник
+#EXTINF:-1 group-title="Кинозалы Смотрим" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/smotrim-100-prazdnik.png",Смотрим 100% Праздник
 https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
-#EXTINF:-1 group-title="Кинозалы Смотрим",Смотрим 100% Факты
+#EXTINF:-1 group-title="Кинозалы Смотрим" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/smotrim-100-fakty.png",Смотрим 100% Факты
 https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 
 #EXTINF:-1 group-title="Детские",Детский
