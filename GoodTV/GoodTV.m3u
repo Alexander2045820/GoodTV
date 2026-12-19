@@ -410,73 +410,74 @@ http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 #EXTINF:-1 group-title="Детские" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/shayan.png",Шаян ТВ
 http://shayan.bonus-tv.ru:80/cdn/shayan/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Развлекательные",2x2
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/2na2.png",2x2
 http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",2x2 (+2)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",2x2 (+4)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",2x2 (+7)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Leomax 24
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/leomax24.png",Leomax 24
 https://v4.proofix.ru/7tv-live/index.m3u8
-#EXTINF:-1 group-title="Развлекательные",RUTUBE TV
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/rutube.png",RUTUBE TV
 https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=U_og5iHG6xVp0V3KXYMB0g&e=2070623479&scheme=https
-#EXTINF:-1 group-title="Развлекательные",Magnat
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/magnat.png",Magnat
 https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=U9xc8sk52cUP-dWSxPLjyQ&e=2094731296&scheme=https
-#EXTINF:-1 group-title="Развлекательные",TVM Channel
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tvmchannel.png",TVM Channel
 https://cdn-01.bonus-tv.ru/tvm_edge/index.m3u8
-#EXTINF:-1 group-title="Развлекательные",Камин
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/kamin.png",Камин
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Продвижение
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/prodvizhenie.png",Продвижение
 http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
-#EXTINF:-1 group-title="Развлекательные",СТС Love
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/sts-love.png",СТС Love
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",СТС Love (+2)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",СТС Love (+4)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_4/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Суббота
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/subbota.png",Суббота
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Суббота (+2)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Суббота (+4)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_4/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Суббота (+7)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_7/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Твоё ТВ HD
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tvoetv.png",Твоё ТВ HD
 https://tvoetv.space/tvoetv/index.m3u8
-#EXTINF:-1 group-title="Развлекательные",Твоё ТВ - Юмор
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tvoetv_humor.png",Твоё ТВ - Юмор
 http://tvoetv.space:8080/tvoetv_humor/video.m3u8
-#EXTINF:-1 group-title="Развлекательные",Теледом
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/teledom.png",Теледом
 http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
-#EXTINF:-1 group-title="Развлекательные",Тео-ТВ
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/teotv.png",Тео-ТВ
 http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",ТНТ4
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tnt4.png",ТНТ4
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",ТНТ4 (+2)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",ТНТ4 (+4)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_4/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",ТНТ4 (+7)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_7/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Толк
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tolk.png",Толк
 https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные",Че!
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/che.png",Че!
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Че! (+2)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Че! (+4)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_4/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Че! (+7)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Ю
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/yu.png",Ю
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Ю (+2)
+
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/2na2-pl2.png",2x2 (+2)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_2/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/2na2-pl4.png",2x2 (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/2na2-pl7.png",2x2 (+7)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/sts-love-pl2.png",СТС Love (+2)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_2/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/sts-love-pl4.png",СТС Love (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_4/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/subbota-pl2.png",Суббота (+2)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_2/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/subbota-pl4.png",Суббота (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_4/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/subbota-pl7.png",Суббота (+7)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_7/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tnt4-pl2.png",ТНТ4 (+2)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_2/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tnt4-pl4.png",ТНТ4 (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_4/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tnt4-pl7.png",ТНТ4 (+7)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_7/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/che-pl2.png",Че! (+2)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_2/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/che-pl4.png",Че! (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_4/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/che-pl7.png",Че! (+7)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/yu-pl2.png",Ю (+2)
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Ю (+4)
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/yu-pl4.png",Ю (+4)
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные",Ю (+7)
+#EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/yu-pl7.png",Ю (+7)
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
 
 #EXTINF:-1 group-title="Познавательные",English Club TV
