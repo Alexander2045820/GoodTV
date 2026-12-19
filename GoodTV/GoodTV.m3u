@@ -480,113 +480,113 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
 #EXTINF:-1 group-title="Развлекательные +" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/yu-pl7.png",Ю (+7)
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
 
-#EXTINF:-1 group-title="Познавательные",English Club TV
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/english-club.png",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",RAZ 3
-https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",Joy Cook
-https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
-#EXTINF:-1 group-title="Познавательные",This is Bulgaria HD
-https://streamer103.neterra.tv/thisisbulgaria/thisisbulgaria_HD.m3u8
-#EXTINF:-1 group-title="Познавательные",Живая планета
-http://185.46.16.239:8000/Zhivaya_Planeta
-#EXTINF:-1 group-title="Познавательные",Наука 2.0
-http://185.46.16.239:8000/Nauka_2.0
-#EXTINF:-1 group-title="Познавательные",История
-http://185.46.16.239:8000/Istoriya
-#EXTINF:-1 group-title="Познавательные",Драйв
-http://185.46.16.239:8000/Drayv
-#EXTINF:-1 group-title="Познавательные",Аква ТВ
-http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Полёт ТВ
-http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Доктор
-http://45.11.139.43:8555/doctor/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Тонус ТВ
-http://194.143.148.28/Mir24/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Мы
-https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=acnxSdYUjLCOnL3AgQmt0Q&e=2094731337&scheme=https
-#EXTINF:-1 group-title="Познавательные",Неизвестная Россия
-http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Неизвестная планета
-http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Открытый мир
-http://v4.proofix.ru/0mir/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Univer TV
-https://cdn.universmotri.ru/live/hq.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",Просвещение
-http://cdn-01.bonus-tv.ru/prosveschenie_edge/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Познавательные",Охота и рыбалка
-http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Охотник и рыболов
-https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=fkQ736icvvu4TFmhGepF8w&e=2082240617&scheme=https
-#EXTINF:-1 group-title="Познавательные",Загородный International
-https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=8BcqpKHAHMVW2uxKcC4Czg&e=2082240618&scheme=https
-#EXTINF:-1 group-title="Познавательные",HHQ
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/hhq.png",HHQ
 https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=3BgQMRCckrfpUJZSDpttZA&e=2094731319&scheme=https
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/raz3.png",RAZ 3
+https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/foodman-club.png",Foodman.club
+https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/this-is-bulgaria.png",This is Bulgaria HD
+https://streamer103.neterra.tv/thisisbulgaria/thisisbulgaria_HD.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/zhivaya-planeta.png",Живая планета
+http://185.46.16.239:8000/Zhivaya_Planeta
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/nauka-20.png",Наука 2.0
+http://185.46.16.239:8000/Nauka_2.0
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/istoria.png",История
+http://185.46.16.239:8000/Istoriya
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/drive.png",Драйв
+http://185.46.16.239:8000/Drayv
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/akva.png",Аква ТВ
+http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/polet.png",Полёт ТВ
+http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/doktor.png",Доктор
+http://45.11.139.43:8555/doctor/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/tonus.png",Тонус ТВ
+http://194.143.148.28/Mir24/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/we.png",Мы
+https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=acnxSdYUjLCOnL3AgQmt0Q&e=2094731337&scheme=https
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/neizvestnaya-russia.png",Неизвестная Россия
+http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/neizvestnaya-planeta.png",Неизвестная планета
+http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/otkryty-mir.png",Открытый мир
+http://v4.proofix.ru/0mir/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/univer.png",Univer TV
+https://cdn.universmotri.ru/live/hq.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/prosveschenie.png",Просвещение
+http://cdn-01.bonus-tv.ru/prosveschenie_edge/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/ohota-rybalka.png",Охота и рыбалка
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/ohotnik-rybolov.png",Охотник и рыболов
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=fkQ736icvvu4TFmhGepF8w&e=2082240617&scheme=https
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/zagorodny-int.png",Загородный International
+https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=8BcqpKHAHMVW2uxKcC4Czg&e=2082240618&scheme=https
 
-#EXTINF:-1 group-title="Религиозные",Союз
+#EXTINF:-1 group-title="Религиозные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Союз
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1 group-title="Религиозные",МузСоюз
+#EXTINF:-1 group-title="Религиозные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",МузСоюз
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
-#EXTINF:-1 group-title="Религиозные",Надежда
+#EXTINF:-1 group-title="Религиозные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Надежда
 http://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/tracks-v1a1/mono.m3u8?hls_proxy_host=5edf215ae950326c87f8788991c1ffc7
-#EXTINF:-1 group-title="Религиозные",Три ангела
+#EXTINF:-1 group-title="Религиозные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Три ангела
 https://hls.tv.3angels.ru/stream.m3u8
-#EXTINF:-1 group-title="Религиозные",Хузур ТВ
+#EXTINF:-1 group-title="Религиозные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Хузур ТВ
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
-#EXTINF:-1 group-title="Религиозные",ТБН Россия
+#EXTINF:-1 group-title="Религиозные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ТБН Россия
 https://5d23269b3ec0c.streamlock.net/WEB_TBN/TBN.stream/playlist.m3u8
-#EXTINF:-1 group-title="Религиозные",TBN BALTIA
+#EXTINF:-1 group-title="Религиозные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",TBN BALTIA
 http://dc.tbnbaltia.eu:8088/web/tracks-v1a1/rewind-21600.ts.m3u8
 
-#EXTINF:-1 group-title="Спортивные",1TV Sport
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",1TV Sport
 https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Спортивные",Turkmen Sport
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Turkmen Sport
 http://217.174.225.146/hls/ch004_720/index.m3u8
-#EXTINF:-1 group-title="Спортивные",Canal Motor
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Canal Motor
 http://digicom.hls.iptvdc.com/canalmotor/index.m3u8
-#EXTINF:-1 group-title="Спортивные",Primocanale Sport
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Primocanale Sport
 https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Спортивные",NHL Network [US]
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",NHL Network [US]
 https://bl.rutube.ru/livestream/7a485ef5da9fe50ba939f36ca3e6ed96/index.m3u8?s=nQp2zYvW4Q0xNaA1bCAq6Q&e=2082240649&scheme=https
-#EXTINF:-1 group-title="Спортивные",NBA TV
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",NBA TV
 https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=KEqvHsiFtrPDTG-MAa2o-Q&e=2082240650&scheme=https
-#EXTINF:-1 group-title="Спортивные",Real Madrid TV
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
-#EXTINF:-1 group-title="Спортивные",SKY SPORTS CRICKET
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",SKY SPORTS CRICKET
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=6T1wKyX18078UH1RDfbvhA&e=2094731394&scheme=https
-#EXTINF:-1 group-title="Спортивные",Sky Sports Golf
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Sky Sports Golf
 https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8?s=yCN8102qnnw5U6oy3tmOZg&e=2094731395&scheme=https
-#EXTINF:-1 group-title="Спортивные",Sky Sports Premier League
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Sky Sports Premier League
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=CSdmJOZNxmIJI_rmqDGeng&e=2094731395&scheme=https
-#EXTINF:-1 group-title="Спортивные",Sky Sports Racing
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Sky Sports Racing
 https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=CVheUzvij_V_q-jgT4IyuQ&e=2094731396&scheme=https
-#EXTINF:-1 group-title="Спортивные",Sky Sports Tennis
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Sky Sports Tennis
 https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=hJjcviv7rKxXEmlaj8j7CA&e=2094731396&scheme=https
-#EXTINF:-1 group-title="Спортивные",Sports Grid
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Sports Grid
 https://bl.rutube.ru/livestream/afc3073ec3efc6cb70c88ce6acaf4344/index.m3u8?s=DV5qum_vy7KHwrIIeJwO_w&e=2094731397&scheme=https
-#EXTINF:-1 group-title="Спортивные",TVS Classic Sports
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",TVS Classic Sports
 https://bl.rutube.ru/livestream/9f28acb802549828d3ce7fbd8ecc17d3/index.m3u8?s=dyJxYXSszhux72JiVfsR1w&e=2094731397&scheme=https
-#EXTINF:-1 group-title="Спортивные",beIN SPORTS XTRA Español
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",beIN SPORTS XTRA Español
 https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=ZoO1YT9qkomTcljgpyh9hA&e=2094731398&scheme=https
-#EXTINF:-1 group-title="Спортивные",Unbeaten
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Unbeaten
 https://bl.rutube.ru/livestream/efc2833169ec20a3ea61197714bea6ab/index.m3u8?s=5z-ZYr0WULNK7GYdQRIwIA&e=2094731399&scheme=https
-#EXTINF:-1 group-title="Спортивные",Волейбол
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Волейбол
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=CP_jU9o0JaR8rWl3yMUiPA&e=2082240651&scheme=https
-#EXTINF:-1 group-title="Спортивные",Мото Драйв ТВ
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Мото Драйв ТВ
 https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
-#EXTINF:-1 group-title="Спортивные",Старт
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Старт
 https://bl.webcaster.pro/media/playlist/api_free_fd14ed34164a52d1090e4cb9db93683f/4_79276517/480p/d33bbf3e6ac7c41524eae5d1c3d9258d/4873167902.m3u8?live=15&ref=https://tvstart.ru/channels/tv-start/
-#EXTINF:-1 group-title="Спортивные",Старт Баскет
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Старт Баскет
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/1080p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8
-#EXTINF:-1 group-title="Спортивные",Старт Триумф
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Старт Триумф
 https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/1080p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8
-#EXTINF:-1 group-title="Спортивные",ТВ Спорт
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ТВ Спорт
 http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Спортивные" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png",Спорт
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Спорт
 https://rpn3.bozztv.com/dvrfl07/ushba46/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Спортивные" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png",Овертайм
+#EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Овертайм
 https://rpn3.bozztv.com/dvrfl07/ushba55/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Музыкальные",Deluxe Music
