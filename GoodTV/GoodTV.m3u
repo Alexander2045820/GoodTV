@@ -369,6 +369,8 @@ https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=Px
 https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=Z_PtD22hYEbsSKfsLbR0dg&e=2094731306&scheme=https
 #EXTINF:-1 group-title="Кинозалы RUTUBE" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/movies.png",Экшн фильмы
 https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=c7MqiSLxhRpuGTfzh4oyQw&e=2094731309&scheme=https
+#EXTINF:-1 group-title="Кинозалы RUTUBE" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Музыкальные клипы
+https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=2jVVJaRjm33yQLuIaDRffg&e=2094731377&scheme=https
 
 #EXTINF:-1 group-title="Кинозалы Смотрим" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/smotrim-100-detskoe.png",Смотрим 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
@@ -561,6 +563,8 @@ https://rpn3.bozztv.com/dvrfl07/ushba55/tracks-v1a1/mono.m3u8
 http://194.26.229.213/chdtv_ru_rock/index.m3u8
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",CHD Rock HD
 http://194.26.229.213/chdtv_rock/index.m3u8
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",VIVA Russia HD
+https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=-vb3dVerucsa-FkrzmpPyQ&e=2094731391&scheme=https
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Курай
 http://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Страна FM
@@ -569,40 +573,6 @@ https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
 http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R05_OTT_VLG_KZN_MAIDAN/variant.m3u8?version2
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Матур ТВ
 https://s45177.cdn.ngenix.net/hls/CH_R02_MATURTV/variant.m3u8?version=2
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Музыкальные клипы
-https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=2jVVJaRjm33yQLuIaDRffg&e=2094731377&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Смотри Радио
-https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=jaFda1UCJsHMQqMXzkTUZw&e=2094731378&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Big Hits
-https://bl.rutube.ru/livestream/c7b8a6f89c95f9d224d7811d4489d5f7/index.m3u8?s=KHT3VFpfeQiLe8ukjJbC-w&e=2094731383&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Rock
-https://bl.rutube.ru/livestream/a1bad1d3fee40a92df8f3d8d3de16821/index.m3u8?s=UwS8mA8PRguIq6ZTZ6d_2A&e=2094731384&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Dance Radio
-https://bl.rutube.ru/livestream/21675e5154442266a0c154f168a6b019/index.m3u8?s=6Coq4wxD0yz47w2_oWMWzA&e=2094731384&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Russian Hits
-https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=-i0DLNoHXIEUJTM-aYsVVQ&e=2094731386&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Гоп FM
-https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=Ma8e6oGp6WI3HNwgCBf2DQ&e=2094731386&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Megamix
-https://bl.rutube.ru/livestream/60b73481dcc9880850f22690142c8d17/index.m3u8?s=IlXAyv4oc9PZLZy8VoPGhg&e=2094731387&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Russian Mix
-https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=bUjaesedIhEhJ0uavvH49g&e=2094731387&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Deep
-https://bl.rutube.ru/livestream/9249feec1c78e5414f68ecf40a6645d2/index.m3u8?s=JePoBMGKzaS2YBJRBz7WCg&e=2094731388&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Chill House
-https://bl.rutube.ru/livestream/149b862a6f45faed8800e28c15066c21/index.m3u8?s=YVg1Th1e1vb4nFXC7TrSdQ&e=2094731389&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Drum n Bass
-https://bl.rutube.ru/livestream/dc756dfadfdb320e9cec39b35def79e3/index.m3u8?s=azKPTV-y3dD7OlO56HZP9Q&e=2094731389&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Chill-Out
-https://bl.rutube.ru/livestream/6ad623fe9b908f3823c47e77cd981cd4/index.m3u8?s=SN7k5GjFR1yJYKF893UFKg&e=2094731390&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Techno by Innocence
-https://bl.rutube.ru/livestream/a385dcd78395ea7740d1aed28980fe6c/index.m3u8?s=YeW8_rIUyVnDcg5kxLgj9A&e=2094731390&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Trance
-https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=Zk1LXrmFSO0qQTL_btj6DA&e=2094731391&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",VIVA Russia HD
-https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=-vb3dVerucsa-FkrzmpPyQ&e=2094731391&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Супердискотека 90х
-https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=jAOD7y9AgZtXPDPAbIwRLw&e=2078482435&scheme=https
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Retro Music
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Таврия
@@ -611,8 +581,6 @@ https://bl.rutube.ru/livestream/a969ca8279415378bc8abd345fcfded9/index.m3u8?s=SW
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=9ScEdaNJpsOIs7T3A0ScyA&e=2082240642&scheme=https
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ММТВ
 https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=NjKwpfCqyanh_iQdbpJDUw&e=2082240643&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Now Rock
-https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=3WHGGtVo7aaUWpdHdcnXvA&e=2082240643&scheme=https
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Phonk
 https://bl.rutube.ru/livestream/f972da70f03eee3d14fcff4113a8b6e4/index.m3u8?s=Z5_MOOXcAJNM2JWWJBYw6w&e=2082240646&scheme=https
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Шансон-ТВ
@@ -674,6 +642,37 @@ https://inra3.pravradio.ru/stream.mp3
 http://skazka.amgradio.ru/Skazka
 #EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",KIDS
 https://strm112.1.fm/kidsfm_mobile_mp3?aw_0_req.gdpr=true&listenerid=29ec89dd3733046f617da18c90d61457&awparams=companionAds%3Atrue
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Смотри Радио
+https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=jaFda1UCJsHMQqMXzkTUZw&e=2094731378&scheme=https
+
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Big Hits
+https://bl.rutube.ru/livestream/c7b8a6f89c95f9d224d7811d4489d5f7/index.m3u8?s=KHT3VFpfeQiLe8ukjJbC-w&e=2094731383&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Rock
+https://bl.rutube.ru/livestream/a1bad1d3fee40a92df8f3d8d3de16821/index.m3u8?s=UwS8mA8PRguIq6ZTZ6d_2A&e=2094731384&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Dance Radio
+https://bl.rutube.ru/livestream/21675e5154442266a0c154f168a6b019/index.m3u8?s=6Coq4wxD0yz47w2_oWMWzA&e=2094731384&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Russian Hits
+https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=-i0DLNoHXIEUJTM-aYsVVQ&e=2094731386&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Гоп FM
+https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=Ma8e6oGp6WI3HNwgCBf2DQ&e=2094731386&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Megamix
+https://bl.rutube.ru/livestream/60b73481dcc9880850f22690142c8d17/index.m3u8?s=IlXAyv4oc9PZLZy8VoPGhg&e=2094731387&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Russian Mix
+https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=bUjaesedIhEhJ0uavvH49g&e=2094731387&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Deep
+https://bl.rutube.ru/livestream/9249feec1c78e5414f68ecf40a6645d2/index.m3u8?s=JePoBMGKzaS2YBJRBz7WCg&e=2094731388&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Chill House
+https://bl.rutube.ru/livestream/149b862a6f45faed8800e28c15066c21/index.m3u8?s=YVg1Th1e1vb4nFXC7TrSdQ&e=2094731389&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Drum n Bass
+https://bl.rutube.ru/livestream/dc756dfadfdb320e9cec39b35def79e3/index.m3u8?s=azKPTV-y3dD7OlO56HZP9Q&e=2094731389&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Chill-Out
+https://bl.rutube.ru/livestream/6ad623fe9b908f3823c47e77cd981cd4/index.m3u8?s=SN7k5GjFR1yJYKF893UFKg&e=2094731390&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Techno by Innocence
+https://bl.rutube.ru/livestream/a385dcd78395ea7740d1aed28980fe6c/index.m3u8?s=YeW8_rIUyVnDcg5kxLgj9A&e=2094731390&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Trance
+https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=Zk1LXrmFSO0qQTL_btj6DA&e=2094731391&scheme=https
+#EXTINF:-1 group-title="Радио Record" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Супердискотека 90х
+https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=jAOD7y9AgZtXPDPAbIwRLw&e=2078482435&scheme=https
 
 #EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",НТК
 https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_ELISTA_HAMDAN/variant.m3u8
@@ -1098,6 +1097,8 @@ https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=CV
 https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=hJjcviv7rKxXEmlaj8j7CA&e=2094731396&scheme=https
 #EXTINF:-1 group-title="Великобритания" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Afrobeats TV
 https://stream.ecable.tv/afrobeats/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Now Rock
+https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=3WHGGtVo7aaUWpdHdcnXvA&e=2082240643&scheme=https
 
 #EXTINF:-1 group-title="Германия" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Deluxe Music
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
