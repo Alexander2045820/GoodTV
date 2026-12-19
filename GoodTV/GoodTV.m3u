@@ -589,599 +589,599 @@ https://rpn3.bozztv.com/dvrfl07/ushba46/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Спортивные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Овертайм
 https://rpn3.bozztv.com/dvrfl07/ushba55/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Музыкальные",Deluxe Music
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Deluxe Music
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 group-title="Музыкальные",Deluxe Rap
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Deluxe Rap
 http://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
-#EXTINF:-1 group-title="Музыкальные",City TV
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",City TV
 https://tv.city.bg/play/tshls/citytv/2.m3u8
-#EXTINF:-1 group-title="Музыкальные",AFN Music
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",AFN Music
 https://bozztv.com/1gbw5/tintv2/tintv2/chunklist.m3u8
-#EXTINF:-1 group-title="Музыкальные",88 STEREO TV
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",88 STEREO TV
 http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",Afrobeats TV
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Afrobeats TV
 https://stream.ecable.tv/afrobeats/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Музыкальные",CHD RU Rock HD
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",CHD RU Rock HD
 http://194.26.229.213/chdtv_ru_rock/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",CHD Rock HD
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",CHD Rock HD
 http://194.26.229.213/chdtv_rock/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Stingray iConcerts HD
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Stingray iConcerts HD
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",Radio M2O
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Radio M2O
 http://streamcdnm5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Clubbing TV HD
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Clubbing TV HD
 http://46.151.151.250:9201
-#EXTINF:-1 group-title="Музыкальные",kronehit
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",kronehit
 http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1628000.m3u8
-#EXTINF:-1 group-title="Музыкальные",Курай
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Курай
 http://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",Страна FM
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Страна FM
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",Майдан
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Майдан
 http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R05_OTT_VLG_KZN_MAIDAN/variant.m3u8?version2
-#EXTINF:-1 group-title="Музыкальные",Матур ТВ
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Матур ТВ
 https://s45177.cdn.ngenix.net/hls/CH_R02_MATURTV/variant.m3u8?version=2
-#EXTINF:-1 group-title="Музыкальные",TVM3 [CH]
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",TVM3 [CH]
 https://edge15.vedge.infomaniak.com/livecast/tvm3/chunklist_w678388921.m3u8
-#EXTINF:-1 group-title="Музыкальные",Deejay TV [IT]
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Deejay TV [IT]
 https://streamcdnm4-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",Музыкальные клипы
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Музыкальные клипы
 https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=2jVVJaRjm33yQLuIaDRffg&e=2094731377&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Смотри Радио
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Смотри Радио
 https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=jaFda1UCJsHMQqMXzkTUZw&e=2094731378&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Activa TV
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Activa TV
 https://bl.rutube.ru/livestream/8e9da41366fcb497aaeade579f0d715f/index.m3u8?s=K6jO0ZEWYyrmz_IB7fZ8ow&e=2094731379&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Big Hits
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Big Hits
 https://bl.rutube.ru/livestream/c7b8a6f89c95f9d224d7811d4489d5f7/index.m3u8?s=KHT3VFpfeQiLe8ukjJbC-w&e=2094731383&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Rock
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Rock
 https://bl.rutube.ru/livestream/a1bad1d3fee40a92df8f3d8d3de16821/index.m3u8?s=UwS8mA8PRguIq6ZTZ6d_2A&e=2094731384&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Dance Radio
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Dance Radio
 https://bl.rutube.ru/livestream/21675e5154442266a0c154f168a6b019/index.m3u8?s=6Coq4wxD0yz47w2_oWMWzA&e=2094731384&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Russian Hits
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Russian Hits
 https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=-i0DLNoHXIEUJTM-aYsVVQ&e=2094731386&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Гоп FM
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Гоп FM
 https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=Ma8e6oGp6WI3HNwgCBf2DQ&e=2094731386&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Megamix
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Megamix
 https://bl.rutube.ru/livestream/60b73481dcc9880850f22690142c8d17/index.m3u8?s=IlXAyv4oc9PZLZy8VoPGhg&e=2094731387&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Russian Mix
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Russian Mix
 https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=bUjaesedIhEhJ0uavvH49g&e=2094731387&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Deep
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Deep
 https://bl.rutube.ru/livestream/9249feec1c78e5414f68ecf40a6645d2/index.m3u8?s=JePoBMGKzaS2YBJRBz7WCg&e=2094731388&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Chill House
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Chill House
 https://bl.rutube.ru/livestream/149b862a6f45faed8800e28c15066c21/index.m3u8?s=YVg1Th1e1vb4nFXC7TrSdQ&e=2094731389&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Drum n Bass
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Drum n Bass
 https://bl.rutube.ru/livestream/dc756dfadfdb320e9cec39b35def79e3/index.m3u8?s=azKPTV-y3dD7OlO56HZP9Q&e=2094731389&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Chill-Out
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Chill-Out
 https://bl.rutube.ru/livestream/6ad623fe9b908f3823c47e77cd981cd4/index.m3u8?s=SN7k5GjFR1yJYKF893UFKg&e=2094731390&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Techno by Innocence
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Techno by Innocence
 https://bl.rutube.ru/livestream/a385dcd78395ea7740d1aed28980fe6c/index.m3u8?s=YeW8_rIUyVnDcg5kxLgj9A&e=2094731390&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Trance
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Trance
 https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=Zk1LXrmFSO0qQTL_btj6DA&e=2094731391&scheme=https
-#EXTINF:-1 group-title="Музыкальные",VIVA Russia HD
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",VIVA Russia HD
 https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=-vb3dVerucsa-FkrzmpPyQ&e=2094731391&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Супердискотека 90х
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Супердискотека 90х
 https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=jAOD7y9AgZtXPDPAbIwRLw&e=2078482435&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Retro Music
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Retro Music
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",Таврия
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Таврия
 https://bl.rutube.ru/livestream/a969ca8279415378bc8abd345fcfded9/index.m3u8?s=SWeMr6UsoqFQGJtIn0rtxw&e=2094731335&scheme=https
-#EXTINF:-1 group-title="Музыкальные",RU.TV
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",RU.TV
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=9ScEdaNJpsOIs7T3A0ScyA&e=2082240642&scheme=https
-#EXTINF:-1 group-title="Музыкальные",ММТВ
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ММТВ
 https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=NjKwpfCqyanh_iQdbpJDUw&e=2082240643&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Now Rock
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Now Rock
 https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=3WHGGtVo7aaUWpdHdcnXvA&e=2082240643&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Phonk
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Phonk
 https://bl.rutube.ru/livestream/f972da70f03eee3d14fcff4113a8b6e4/index.m3u8?s=Z5_MOOXcAJNM2JWWJBYw6w&e=2082240646&scheme=https
-#EXTINF:-1 group-title="Музыкальные",Шансон-ТВ
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Шансон-ТВ
 http://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",FON music
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",FON music
 https://cdn-01.bonus-tv.ru/tntmusic/playlist.m3u8
-#EXTINF:-1 group-title="Музыкальные",Восток ТВ
+#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Восток ТВ
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 
-#EXTINF:-1 group-title="Радио",Радио Центр
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Радио Центр
 https://centrfm.dc.beltelecom.by/centrfm/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Радио",Радио Харьков Z
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Радио Харьков Z
 http://node1.craftradio.ru:8000/215_55AE795B
-#EXTINF:-1 group-title="Радио",Радио Пика
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Радио Пика
 https://radio.pika-fm.ru:8443/pika.fm
-#EXTINF:-1 group-title="Радио",Radio Fresh
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Radio Fresh
 https://fresh.amgradio.ru/Fresh?nc=624857
-#EXTINF:-1 group-title="Радио",MUSIC BOX RADIO
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",MUSIC BOX RADIO
 https://musicbox.amgradio.ru/musicbox?nc=26572
-#EXTINF:-1 group-title="Радио",Джем FM
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Джем FM
 https://online.jamfm.ru/jam_aacplus?v=1743007755223
-#EXTINF:-1 group-title="Радио",Дорожное радио
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Дорожное радио
 https://dorognoe.hostingradio.ru/radio
-#EXTINF:-1 group-title="Радио",Радио Дача
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Радио Дача
 https://ic1.radiosignal.one/vanya
-#EXTINF:-1 group-title="Радио",Пионер FM
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Пионер FM
 https://listen10.myradio24.com/pionerfm
-#EXTINF:-1 group-title="Радио",Радио Mix FM
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Радио Mix FM
 http://radio.gubernia.com:8000/radio4
-#EXTINF:-1 group-title="Радио",Радио Хорошего Настроения
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Радио Хорошего Настроения
 http://188.93.129.110:8000/fm1018
-#EXTINF:-1 group-title="Радио",Dance One
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Dance One
 https://strm112.1.fm/dance_mobile_mp3?aw_0_req.gdpr=true&listenerid=1743001209878_0.01621769389726002&awparams=companionAds%3Atrue
-#EXTINF:-1 group-title="Радио",Trance Hits
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Trance Hits
 https://radiorecord.hostingradio.ru/trancehits96.aacp
-#EXTINF:-1 group-title="Радио",Relax FM Gold
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Relax FM Gold
 https://pub0201.101.ru/stream/trust/mp3/128/266
-#EXTINF:-1 group-title="Радио",Радио FM
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Радио FM
 https://hls-01-regions.emgsound.ru/12_msk/playlist.m3u8
-#EXTINF:-1 group-title="Радио",Радио Ваня
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Радио Ваня
 https://icecast-radiovanya.cdnvideo.ru/radiovanya?60f0
-#EXTINF:-1 group-title="Радио",00s Hip Hop
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",00s Hip Hop
 https://strm112.1.fm/club_mobile_mp3?aw_0_req.gdpr=true&listenerid=29ec89dd3733046f617da18c90d61457&awparams=companionAds%3Atrue
-#EXTINF:-1 group-title="Радио",Urban - Европа Плюс
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Urban - Европа Плюс
 https://epdop.hostingradio.ru:8033/ep-urban128.mp3
-#EXTINF:-1 group-title="Радио",Rap Hits
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Rap Hits
 https://radiorecord.hostingradio.ru/rap96.aacp
-#EXTINF:-1 group-title="Радио",BOM Psytrance
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",BOM Psytrance
 https://strm112.1.fm/psytrance_mobile_mp3?aw_0_req.gdpr=true&listenerid=29ec89dd3733046f617da18c90d61457&awparams=companionAds%3Atrue
-#EXTINF:-1 group-title="Радио",Metallica - Радио Maximum
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Metallica - Радио Maximum
 https://metallica.hostingradio.ru/metallica96.aacp
-#EXTINF:-1 group-title="Радио",Радио Маяк
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Радио Маяк
 https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps
-#EXTINF:-1 group-title="Радио",Радио Радонеж
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Радио Радонеж
 https://icecast-radonezh.cdnvideo.ru/rad128
-#EXTINF:-1 group-title="Радио",Воскресение
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Воскресение
 https://inra3.pravradio.ru/stream.mp3
-#EXTINF:-1 group-title="Радио",СКАЗКА FM
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",СКАЗКА FM
 http://skazka.amgradio.ru/Skazka
-#EXTINF:-1 group-title="Радио",KIDS
+#EXTINF:-1 group-title="Радио" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",KIDS
 https://strm112.1.fm/kidsfm_mobile_mp3?aw_0_req.gdpr=true&listenerid=29ec89dd3733046f617da18c90d61457&awparams=companionAds%3Atrue
 
-#EXTINF:-1 group-title="Региональные",НТК
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",НТК
 https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_ELISTA_HAMDAN/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Экспресс
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Экспресс
 https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R01_EXPRESS/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Эфир
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Эфир
 http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_EFIR/variant.m3u8
-#EXTINF:-1 group-title="Региональные",ТНВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ТНВ
 https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_TNVT/variant.m3u8
-#EXTINF:-1 group-title="Региональные",TMTV
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",TMTV
 https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R03_TMTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Чаваш ЕН
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Чаваш ЕН
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_NATIONALTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Юрган
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Юрган
 https://rt-nw-komi-htlive.cdn.ngenix.net/hls/CH_R01_YURGAN/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Ямал 1
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Ямал 1
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ARKTIKA24_URAL_YNF/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Колыма-Плюс
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Колыма-Плюс
 https://tw2ywfm7jbp.a.trbcdn.net/livemaster/7phjk_live-papd7z4v92.smil/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Сургут 1
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Сургут 1
 https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=aybfR8KBP3iXCVXoUGdNVw&e=2094731325&scheme=https
-#EXTINF:-1 group-title="Региональные",86 Сургут
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",86 Сургут
 https://sitv.ru/hls/s86.m3u8
-#EXTINF:-1 group-title="Региональные",UTV
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",UTV
 https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=Ri9c2PGEjfrI6sCB8sLM7g&e=2094731339&scheme=https
-#EXTINF:-1 group-title="Региональные",Сангат
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Сангат
 https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=CGKsih2kdMNycTdkh4F81g&e=2094731341&scheme=https
-#EXTINF:-1 group-title="Региональные",Илли ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Илли ТВ
 https://bl.rutube.ru/livestream/eda2da42eea89951e4135141a30915f7/index.m3u8?s=QWRIt5cQTW6VQY96ax2W8Q&e=2094731343&scheme=https
-#EXTINF:-1 group-title="Региональные",ЛТВ (Люберцы)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ЛТВ (Люберцы)
 https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=Gvnzyb0RBtmohsRDsesAmA&e=2094731343&scheme=https
-#EXTINF:-1 group-title="Региональные",Канал 78
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Канал 78
 https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=u0zViX364aLaCepBuGrFGw&e=2094731344&scheme=https
-#EXTINF:-1 group-title="Региональные",ТМК
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ТМК
 https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=iwaH6r8C9UOF7CbIXYk0BA&e=2094731354&scheme=https
-#EXTINF:-1 group-title="Региональные",Мой мир
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Мой мир
 https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=P36ipeuKO_9elU2vo1RDpw&e=2094731355&scheme=https
-#EXTINF:-1 group-title="Региональные",Импульс Севера
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Импульс Севера
 https://bl.rutube.ru/livestream/342a3e4f3c9bb0d7830a52af0d956c44/index.m3u8?s=3LaL0vXnescbdmrw2nmiYA&e=2094731357&scheme=https
-#EXTINF:-1 group-title="Региональные",Самотлор (Нижневартовск)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Самотлор (Нижневартовск)
 https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=W4goxJGkYQXTjCmII3vDag&e=2094731358&scheme=https
-#EXTINF:-1 group-title="Региональные",МТВ Волгоград
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",МТВ Волгоград
 https://bl.rutube.ru/livestream/1839496ed8242ed47f5c540e25d4ba3f/index.m3u8?s=Ww-YtWZzlo7eDfsyJNm-3w&e=2094731361&scheme=https
-#EXTINF:-1 group-title="Региональные",Царьград
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Царьград
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=V0AQXpRjHNS3p8Eln6nlvA&e=2094731364&scheme=https
-#EXTINF:-1 group-title="Региональные",ТБВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ТБВ
 https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=vvGOA5v9c35ydH03a33QIg&e=2094731365&scheme=https
-#EXTINF:-1 group-title="Региональные",Ямал-Регион
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Ямал-Регион
 https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=T5vaxL9k1OPtRCIJdXsgvw&e=2094731366&scheme=https
-#EXTINF:-1 group-title="Региональные",БТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",БТВ
 https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=cV1fU4rBe6loDHINtbKPAA&e=2094731367&scheme=https
-#EXTINF:-1 group-title="Региональные",Магас
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Магас
 https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=VKHQ4J6A4IFkGms_Nzudig&e=2094731367&scheme=https
-#EXTINF:-1 group-title="Региональные",Канал 12
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Канал 12
 https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=5uwbNsvLD-puLSYLquD7WQ&e=2094731371&scheme=https
-#EXTINF:-1 group-title="Региональные",ЮУРГУ-ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ЮУРГУ-ТВ
 https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=wkZBGaWrR-4x6tPG0kVe3g&e=2094731327&scheme=https
-#EXTINF:-1 group-title="Региональные",Самара 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Самара 24
 https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R03_SAMARA24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Тольятти 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Тольятти 24
 https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_TOLYTTI24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Санкт-Петербург
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Санкт-Петербург
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Саратов 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Саратов 24
 https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R01_SARATOV24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Губерния 33
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Губерния 33
 https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA33/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Город
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Город
 https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R02_GOROD/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Первый Крымский
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Первый Крымский
 https://live1.1tvcrimea.ru/1tvcrimea.m3u8
-#EXTINF:-1 group-title="Региональные",Миллет
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Миллет
 https://live1.1tvcrimea.ru/milletlive.m3u8
-#EXTINF:-1 group-title="Региональные",Симферополь 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Симферополь 24
 https://simf.1tvcrimea.ru/simferopol24.m3u8
-#EXTINF:-1 group-title="Региональные",Телемикс
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Телемикс
 https://s91030.cdn.ngenix.net/hls/CH_R25_TMX/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Область 45
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Область 45
 https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_OBLAST45/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Первый Тульский
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Первый Тульский
 http://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_PERV_TUL/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Сургут 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Сургут 24
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SURGUT24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Новое время
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Новое время
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RADUZNYI/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Тивиком
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Тивиком
 https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_TIVICOM/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Ариг Ус 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Ариг Ус 24
 https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ARIGUS/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Буряад ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Буряад ТВ
 http://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R02_BURYAAD/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Томское время
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Томское время
 http://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R01_TOMSKVREMIA/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Тува 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Тува 24
 http://s93498.cdn.ngenix.net/hls/CH_R01_TUVA24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Тюменское время
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Тюменское время
 https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TUMVR_URAL_TUM/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Моя Удмуртия
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Моя Удмуртия
 http://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R03_MYUDMURTIA/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Репортер 73
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Репортер 73
 https://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R03_REP73/variant.m3u8
-#EXTINF:-1 group-title="Региональные",ЯПервый
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ЯПервый
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Рыбинск-40
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Рыбинск-40
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_RYBINSK40/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Истоки
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Истоки
 https://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_ISTOKI/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Про жизнь
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Про жизнь
 https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_PROJIZN/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Кузбасс Первый
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Кузбасс Первый
 https://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KEM_GTRK/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Регион 29
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Регион 29
 https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R02_PRAVDASEVERA/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Русский Север
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Русский Север
 https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Север
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Север
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",10 канал (Новокузнецк)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",10 канал (Новокузнецк)
 https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_DESYATKA/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Обком
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Обком
 https://www.omsk-kprf.ru/hls/stream.m3u8
-#EXTINF:-1 group-title="Региональные",Первый городской (Омск)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Первый городской (Омск)
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_OMSK_1GORODSKOY/variant.m3u8
-#EXTINF:-1 group-title="Региональные",31 канал
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",31 канал
 http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Башкортостан 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Башкортостан 24
 https://s45177.cdn.ngenix.net/hls/CH_R02_BASHKORTOSTAN24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Арис 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Арис 24
 https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194&scheme=https
-#EXTINF:-1 group-title="Региональные",Тамыр
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Тамыр
 https://s45177.cdn.ngenix.net/hls/CH_R03_TAMYRTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Туган Тел
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Туган Тел
 https://s45177.cdn.ngenix.net/hls/CH_R01_TUGANTEL/variant.m3u8
-#EXTINF:-1 group-title="Региональные",NEXT-TV
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",NEXT-TV
 https://s45177.cdn.ngenix.net/hls/CH_R01_NEXTTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Учалы ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Учалы ТВ
 https://s45177.cdn.ngenix.net/hls/CH_R02_UCHALYTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Своё ТВ Березники
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Своё ТВ Березники
 https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SVOETV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Рифей-ТВ Пермь
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Рифей-ТВ Пермь
 https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_OTT_RENTV_REFEY_PERM/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Волга
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Волга
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R03_VOLGA/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Волга 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Волга 24
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R04_VREMYAN/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Волгоград 1
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Волгоград 1
 https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R06_OTT_STH_VGRAD_VOLGOGRAD1/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Волгоград 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Волгоград 24
 https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_VGRAD_VOLGOGRAD24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Восток 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Восток 24
 https://s91030.cdn.ngenix.net/hls/CH_R01_VOSTOK24_OTT/variant.m3u8
-#EXTINF:-1 group-title="Региональные",6 ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",6 ТВ
 https://s97982.cdn.ngenix.net/hls/CH_R27_6TV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",7 канал (Красноярск)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",7 канал (Красноярск)
 https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R13_OTT_SIB_KRSK_RENTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",8 канал
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",8 канал
 http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_SIB_KRSK_8CHANNEL/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Абакан 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Абакан 24
 https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=lbRb3zr0EFJczX70hVvgfw&e=2070623508&scheme=https
-#EXTINF:-1 group-title="Региональные",Алмазный край
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Алмазный край
 https://stream.almaz-media.tv:8080/hls/720.m3u8
-#EXTINF:-1 group-title="Региональные",Архыз 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Архыз 24
 https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Астрахань 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Астрахань 24
 https://streaming.astrakhan.ru/astrakhan24/tracks-v2a1/mono.m3u8
-#EXTINF:-1 group-title="Региональные",Белгород 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Белгород 24
 https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
-#EXTINF:-1 group-title="Региональные",Брянская губерния HD
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Брянская губерния HD
 https://online.guberniya.tv/hls/gub_3500K/Guberniya_HD_3500K.m3u8
-#EXTINF:-1 group-title="Региональные",БСТ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",БСТ
 https://bsttv.bonus-tv.ru/cdn/bst/playlist_sdhigh.m3u8
-#EXTINF:-1 group-title="Региональные",Ветта 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Ветта 24
 https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VETTA24_PERM/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Вся Уфа
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Вся Уфа
 https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=eKlI_aa8PX3A-krCbqLsRA&e=2070623504&scheme=https
-#EXTINF:-1 group-title="Региональные",Грозный
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Грозный
 https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/1.m3u8
-#EXTINF:-1 group-title="Региональные",Губерния
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Губерния
 https://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Региональные",Дон 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Дон 24
 https://donmedia.bonus-tv.ru/cdn/donmedia/playlist_sdmid.m3u8
-#EXTINF:-1 group-title="Региональные",МЭТР
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",МЭТР
 http://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R03_METR/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Мамонт ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Мамонт ТВ
 https://s34351.cdn.ngenix.net/hls/CH_R14_MAMONT/variant.m3u8
-#EXTINF:-1 group-title="Региональные",НВК Саха
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",НВК Саха
 https://s34351.cdn.ngenix.net/hls/CH_R03_NVC_OTT/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Якутия 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Якутия 24
 https://s34351.cdn.ngenix.net/hls/CH_R14_YKT/variant.m3u8
-#EXTINF:-1 group-title="Региональные",ННТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ННТВ
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R02_NNTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Канал 16 Саров
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Канал 16 Саров
 https://serv25.vintera.tv/test/k16/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Дзержинск ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Дзержинск ТВ
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_DZERZHINSK/variant.m3u8
-#EXTINF:-1 group-title="Региональные",НТМ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",НТМ
 https://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R01_NTM/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Ника ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Ника ТВ
 https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_NIKA/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Новгородское областное телевидение
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Новгородское областное телевидение
 http://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Новый век (Тамбов)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Новый век (Тамбов)
 https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_NOVIY_VEK/variant.m3u8
-#EXTINF:-1 group-title="Региональные",ОРТ (Оренбург)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ОРТ (Оренбург)
 https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R03_ORTPLANET/variant.m3u8
-#EXTINF:-1 group-title="Региональные",НТС-Ирбит
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",НТС-Ирбит
 https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_IRBITVEST_EKT/variant.m3u8
-#EXTINF:-1 group-title="Региональные",4 канал (Екатеринбург)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",4 канал (Екатеринбург)
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Мы и город
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Мы и город
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_MIGOR_URAL_KRASN/variant.m3u8
-#EXTINF:-1 group-title="Региональные",РИМ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",РИМ
 https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RIM_URAL_KURAL/variant.m3u8
-#EXTINF:-1 group-title="Региональные" ,Енисей регион
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Енисей регион
 http://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",ТВК Красноярск
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ТВК Красноярск
 http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KRSK_TVK24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Прима
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Прима
 https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_STS/variant.m3u8
-#EXTINF:-1 group-title="Региональные",TV Губерния
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",TV Губерния
 https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_TVGUBERNIYA/variant.m3u8
-#EXTINF:-1 group-title="Региональные",41 канал Воронеж
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",41 канал Воронеж
 https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_ARGUS/variant.m3u8
-#EXTINF:-1 group-title="Региональные",АСТВ Южно-Сахалинск
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",АСТВ Южно-Сахалинск
 https://s14553.cdn.ngenix.net/hls/CH_R65_OTT_DV_SLIN_ACTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",АТВ-Медиа
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",АТВ-Медиа
 http://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_ATV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Своё ТВ Ставрополь
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Своё ТВ Ставрополь
 https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R03_OTT_STH_STAVR_STV-PLUS/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Кавказ 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Кавказ 24
 https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_STAVR_KAVKAZ24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Аист
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Аист
 https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_AIST/variant.m3u8
-#EXTINF:-1 group-title="Региональные",НТС (Иркутск)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",НТС (Иркутск)
 https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_RENTVIRK/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Актис
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Актис
 https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_AKTIS/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Город 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Город 24
 https://s84942.cdn.ngenix.net/hls/CH_R28_GOROD24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Арктик-TV
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Арктик-TV
 https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R03_ARCTIC/variant.m3u8
-#EXTINF:-1 group-title="Региональные",ТВ-21+
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ТВ-21+
 https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_TV21PLUS/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Среда
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Среда
 https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=-O-Abonlwf-bYzT5hrypYg&e=2070623505&scheme=https
-#EXTINF:-1 group-title="Региональные",Девятка ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Девятка ТВ
 https://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R02_9TV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Евразия
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Евразия
 https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R02_EVRAZIY/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Ивановское общественное телевидение
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Ивановское общественное телевидение
 https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R02_IOT/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Барс
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Барс
 https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R01_BARS/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Камчатка 1
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Камчатка 1
 https://s14131.cdn.ngenix.net/hls/CH_R41_KAMCHATKA/variant.m3u8
-#EXTINF:-1 group-title="Региональные",41 Регион
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",41 Регион
 https://s14131.cdn.ngenix.net/hls/CH_R02_41REG_OTT/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Каскад-24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Каскад-24
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_KASKAD/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Катунь 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Катунь 24
 https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_KATUN24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Краснодар
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Краснодар
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_KRDAR_KRASNODAR/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Кубань 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Кубань 24
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
-#EXTINF:-1 group-title="Региональные",GLN 24 (Геленджик)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",GLN 24 (Геленджик)
 https://serv25.vintera.tv/gelendzhik/stream_1/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",ВОТ ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ВОТ ТВ
 https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные",Липецк 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Липецк 24
 https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=PxMZcpt76COiPH4EwWL3hw&e=2070623508&scheme=https
-#EXTINF:-1 group-title="Региональные",Липецкое время
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Липецкое время
 https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=IOkUTZHoPSqNn0IukRgYNw&e=2070623511&scheme=https
-#EXTINF:-1 group-title="Региональные",Мир Белогорья
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Мир Белогорья
 http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
-#EXTINF:-1 group-title="Региональные",Мордовия 24 
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Мордовия 24
 https://live-mordovia24.cdnvideo.ru/mordovia24/streamtr/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Муром ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Муром ТВ
 http://62.76.73.38/hls/stream.m3u8
-#EXTINF:-1 group-title="Региональные",Наш дом
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Наш дом
 http://85.234.33.63/stream/c11.m3u8
-#EXTINF:-1 group-title="Региональные",Омск ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Омск ТВ
 https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=9LljursQaAxFdR0mnennUQ&e=2070623518&scheme=https
-#EXTINF:-1 group-title="Региональные",Осетия-Ирыстон
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Осетия-Ирыстон
 http://catchup.videoline.ru/iriston/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Региональные",ОТС
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ОТС
 http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_OTC_ap1f55f482a2df2bede07c661806c4eb/hls/1024x576@1272/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Первоуральск ТВ
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Первоуральск ТВ
 https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=RqQza13Ro4UeKu7IwmQbHA&e=2070623502&scheme=https
-#EXTINF:-1 group-title="Региональные",Первый Ростовский
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Первый Ростовский
 https://rost.mediacdn.ru/cdn/rostov1/tracks-v2a1/mono.m3u8
-#EXTINF:-1 group-title="Региональные",Первый Ярославский
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Первый Ярославский
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",РГВК Дагестан
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",РГВК Дагестан
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Салям 
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Салям
 https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Саров 24 
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Саров 24
 http://serv30.vintera.tv:8081/sarov/sarov_stream/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Сочи 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Сочи 24
 http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Sochi Live HD
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Sochi Live HD
 http://serv30.vintera.tv:8081/sochi/sochi_stream/chunks.m3u8
-#EXTINF:-1 group-title="Региональные",Тверской проспект
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Тверской проспект
 http://stream.fastlnk.ru:88/Tverskojj_prospekt/index.m3u8
-#EXTINF:-1 group-title="Региональные",ТСТ (Черемхово)
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ТСТ (Черемхово)
 http://5.183.155.8:88/stream.m3u8
-#EXTINF:-1 group-title="Региональные",Югра
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Югра
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
-#EXTINF:-1 group-title="Региональные",Эхо ТВ 24
+#EXTINF:-1 group-title="Региональные" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Эхо ТВ 24
 http://stream.novouralsk-news.ru/echotv24/echotv24-576p.m3u8
 
-#EXTINF:-1 group-title="Абхазия",Абаза ТВ
+#EXTINF:-1 group-title="Абхазия" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Абаза ТВ
 https://public.apsny.camera/tv_abaza_tv_to_site/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Беларусь",Беларусь 1
+#EXTINF:-1 group-title="Беларусь" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Беларусь 1
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus1.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="Беларусь",Беларусь 2
+#EXTINF:-1 group-title="Беларусь" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Беларусь 2
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus2.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="Беларусь",Беларусь 4
+#EXTINF:-1 group-title="Беларусь" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Беларусь 4
 http://46.56.85.151:8080/0.m3u8
-#EXTINF:-1 group-title="Беларусь",Беларусь 5
+#EXTINF:-1 group-title="Беларусь" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Беларусь 5
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus5.smil/chunklist_b2660000_sleng.m3u8
-#EXTINF:-1 group-title="Беларусь",Беларусь 24
+#EXTINF:-1 group-title="Беларусь" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Беларусь 24
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus24.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="Беларусь",Первый информационный
+#EXTINF:-1 group-title="Беларусь" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Первый информационный
 https://edge50.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="Беларусь",СТВ
+#EXTINF:-1 group-title="Беларусь" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",СТВ
 https://edge50.dc.beltelecom.by/ctv/ctv.stream/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="Беларусь",Витебск
+#EXTINF:-1 group-title="Беларусь" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Витебск
 https://ngtrk.dc.beltelecom.by/vtv/_definst_/vitebsk.stream/playlist.m3u8
-#EXTINF:-1 group-title="Беларусь",Интекс Барановичи
+#EXTINF:-1 group-title="Беларусь" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Интекс Барановичи
 http://86.57.177.44:8110/intex
 
-#EXTINF:-1 group-title="Казахстан",Abai TV
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Abai TV
 http://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
-#EXTINF:-1 group-title="Казахстан",Balapan
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Balapan
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-#EXTINF:-1 group-title="Казахстан",Balapan International
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Balapan International
 https://qazaqstantv-stream.qazcdn.com/international/balapan/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Казахстан",Jibek Joly
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Jibek Joly
 https://stream.qazcdn.net/ex6r514/jjtv/tracks-v3a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Казахстан",JTV
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",JTV
 https://stream8.cinerama.uz/1488/index.m3u8
-#EXTINF:-1 group-title="Казахстан",Qazaqstan
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Qazaqstan
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
-#EXTINF:-1 group-title="Казахстан",Radio Jibek Joly
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Radio Jibek Joly
 https://stream.qazcdn.net/ex6r514/D0Ik7bYjFJq/tracks-v3a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Казахстан",Silk Way Cinema
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Silk Way Cinema
 https://stream.qazcdn.net/ex6r514/silkwaycinema/mono.ts.m3u8
-#EXTINF:-1 group-title="Казахстан",TDK42
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",TDK42
 https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
-#EXTINF:-1 group-title="Казахстан",Ulytau
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Ulytau
 https://ulytau.tv/hls/master.m3u8
-#EXTINF:-1 group-title="Казахстан",МТРК
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",МТРК
 https://tvcdn01.oktv.kz/tv/mtrk/index.m3u8
-#EXTINF:-1 group-title="Казахстан",КТК
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",КТК
 https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
-#EXTINF:-1 group-title="Казахстан",Новое
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Новое
 https://serv25.vintera.tv/novoetv/nov_tv/playlist.m3u8
-#EXTINF:-1 group-title="Казахстан",Рика
+#EXTINF:-1 group-title="Казахстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Рика
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
 
-#EXTINF:-1 group-title="Кыргызстан",ОшТВ
+#EXTINF:-1 group-title="Кыргызстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ОшТВ
 http://212.42.117.34:8080/hls/OshTV.m3u8
-#EXTINF:-1 group-title="Кыргызстан",Любимый 
+#EXTINF:-1 group-title="Кыргызстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Любимый
 https://kgtv.online/live/lyubimyy/playlist.m3u8
-#EXTINF:-1 group-title="Кыргызстан",УТРК Баластан
+#EXTINF:-1 group-title="Кыргызстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",УТРК Баластан
 https://kgtv.online/live/utrk/chunklist_w1037221610.m3u8
-#EXTINF:-1 group-title="Кыргызстан",УТРК Маданият
+#EXTINF:-1 group-title="Кыргызстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",УТРК Маданият
 https://kgtv.online/live/madaniyat/chunklist_w631758037.m3u8
-#EXTINF:-1 group-title="Кыргызстан",УТРК Музыка 
+#EXTINF:-1 group-title="Кыргызстан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",УТРК Музыка
 https://kgtv.online/live/muzyka/chunklist_w952237967.m3u8
 
-#EXTINF:-1 group-title="Узбекистан",ITV Cinema
+#EXTINF:-1 group-title="Узбекистан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ITV Cinema
 https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8
-#EXTINF:-1 group-title="Узбекистан",ITV Music
+#EXTINF:-1 group-title="Узбекистан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",ITV Music
 https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8
-#EXTINF:-1 group-title="Узбекистан",SevimliTV
+#EXTINF:-1 group-title="Узбекистан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",SevimliTV
 https://stream8.cinerama.uz/1017/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Узбекистан",Toshkent
+#EXTINF:-1 group-title="Узбекистан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Toshkent
 https://stream8.cinerama.uz/1003/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Узбекистан",Zo'r TV
+#EXTINF:-1 group-title="Узбекистан" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Zo'r TV
 https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Взрослые 18+",Digital Desire HD
+#EXTINF:-1 group-title="Взрослые 18+" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Digital Desire HD
 http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="Взрослые 18+",Brazzers TV
+#EXTINF:-1 group-title="Взрослые 18+" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Brazzers TV
 http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="Взрослые 18+",Dorcel TV HD
+#EXTINF:-1 group-title="Взрослые 18+" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Dorcel TV HD
 http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="Взрослые 18+",Eroxxx HD
+#EXTINF:-1 group-title="Взрослые 18+" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Eroxxx HD
 http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="Взрослые 18+",Erox
+#EXTINF:-1 group-title="Взрослые 18+" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Erox
 http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="Взрослые 18+",Extasy TV
+#EXTINF:-1 group-title="Взрослые 18+" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Extasy TV
 http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="Взрослые 18+",Babes TV
+#EXTINF:-1 group-title="Взрослые 18+" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Babes TV
 http://88.212.7.11/live/test_basbes_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="Взрослые 18+",Leo TV
+#EXTINF:-1 group-title="Взрослые 18+" tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png",Leo TV
 http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Reality Kings TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Reality Kings TV
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",DUSK
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",DUSK
 http://88.212.7.11/live/test_dusk_sd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Rough
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Rough
 http://cdn.adultiptv.net/rough.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Blonde
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Blonde
 http://cdn.adultiptv.net/blonde.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Anal
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Anal
 http://cdn.adultiptv.net/anal.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Live Cams
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Live Cams
 http://cdn.adultiptv.net/livecams.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Russian
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Russian
 http://cdn.adultiptv.net/russian.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Asian
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Asian
 http://live.adultiptv.net/asian.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Threesome
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Threesome
 http://cdn.adultiptv.net/threesome.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Hardcore
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Hardcore
 http://cdn.adultiptv.net/hardcore.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Teen
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Teen
 http://cdn.adultiptv.net/teen.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",POV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",POV
 http://cdn.adultiptv.net/pov.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Latina
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Latina
 http://cdn.adultiptv.net/latina.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Interracial
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Interracial
 http://cdn.adultiptv.net/interracial.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Big Ass
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Big Ass
 http://cdn.adultiptv.net/bigass.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Fetish
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Fetish
 http://cdn.adultiptv.net/fetish.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Big Tits
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Big Tits
 http://live.redtraffic.xyz/bigtits.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+" ,Big Dick
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Big Dick
 http://cdn.adultiptv.net/bigdick.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",MILF
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",MILF
 http://cdn.adultiptv.net/milf.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Pornstar
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Pornstar
 http://cdn.adultiptv.net/pornstar.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Lesbian
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Lesbian
 http://cdn.adultiptv.net/lesbian.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Brunette
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Brunette
 http://cdn.adultiptv.net/brunette.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Gangbang
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Gangbang
 http://cdn.adultiptv.net/gangbang.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Cuckold
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Cuckold
 http://live.redtraffic.xyz/cuckold.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Blowjob HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Blowjob HD
 http://cdn.adultiptv.net/blowjob.m3u8
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Compilation
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Alexander2045820/GoodTV/refs/heads/main/logo/name.png" tvg-id="no_epg_xxx" group-title="Взрослые 18+",Compilation
 http://cdn.adultiptv.net/compilation.m3u8
