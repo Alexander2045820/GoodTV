@@ -93,5 +93,8 @@ http://185.98.209.11:81/penthouse1/index.m3u8?token=test
 
 #EXTINF:-1 group-title="Грузия",1TV
 https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+#EXTINF:-1 group-title="Грузия",1TV Sport
+https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="Украина",Закон ТВ
 http://195.189.60.253/zakon_tv_hd/video.m3u8
